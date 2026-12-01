@@ -3,11 +3,16 @@
 
     python3 scripts/sync-apps.py          writes apps.json; downloads icons for apps that have none
 
+The site reads the live copies on ame4 first (https://publisher.amemobile.ca/media/site/, written hourly by
+social-publisher's src/site/sync.py; nothing here depends on GitHub beyond hosting). These files are the fallback
+if ame4 can't be reached: refresh them now and then with this script, which also says when an app on the App
+Store isn't on the home page yet and fetches its icon.
+
 The home page (#apps) reads apps.json: an app whose `store` id is in it is shown as live, with its version,
 update date, App Store category and what's new; one that isn't is shown as coming soon. The "Recently updated"
-row is the newest updates. It also writes videos.json: the AME Mobile Apps YouTube channel's uploads (its public
-feed), each matched to an app by the start of its title, for the "Watch it in action" section (#videos) on app pages
-(videos.js). Runs daily in .github/workflows/sync-apps.yml. Standard library only.
+row is the newest updates. videos.json: the AME Mobile Apps YouTube channel's uploads (its public feed), each
+matched to an app by the start of its title, for the "Watch it in action" section (#videos) on app pages
+(videos.js). Standard library only.
 """
 import json
 import re

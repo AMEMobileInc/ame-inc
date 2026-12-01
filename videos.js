@@ -1,9 +1,11 @@
 /* The app's videos on its page: <section id="videos" data-app="<App Store id or page slug>" hidden></section>.
-   Reads /videos.json (the YouTube channel's uploads, matched to apps by scripts/sync-apps.py, daily) and shows a
+   Reads videos.json (the YouTube channel's uploads, matched to apps) live from ame4
+   (https://publisher.amemobile.ca/media/site/, social-publisher's src/site/sync.py, hourly and after each YouTube
+   post), falling back to amemobile.ca's copy, and shows a
    thumbnail for each; a tap loads YouTube's privacy-enhanced player in its place, so nothing loads from YouTube
    until someone presses play. Full tours come first, then Shorts. Stays hidden while an app has no videos.
-   Another site (haptic-mind.amemobile.ca) loads this script from amemobile.ca and adds data-source="https://amemobile.ca/videos.json";
-   a [data-videos-body] element inside the section, such as its own container, receives the content. */
+   Another site (haptic-mind.amemobile.ca) loads this script from amemobile.ca; a [data-videos-body] element inside the
+   section, such as its own container, receives the content. data-source overrides where the list comes from. */
 (function () {
   const section = document.getElementById('videos');
   if (!section) return;
@@ -63,8 +65,17 @@
     return fig;
   }
 
-  fetch(section.dataset.source || '/videos.json', { cache: 'no-cache' })
-    .then((r) => (r.ok ? r.json() : null))
+  const sources = [section.dataset.source || 'https://publisher.amemobile.ca/media/site/videos.json', 'https://amemobile.ca/videos.json'];
+  const load = async () => {
+    for (const url of sources) {
+      try {
+        const r = await fetch(url, { cache: 'no-cache', signal: AbortSignal.timeout(5000) });
+        if (r.ok) return await r.json();
+      } catch { /* try the next */ }
+    }
+    return null;
+  };
+  load()
     .then((data) => {
       const videos = (data?.videos || []).filter((v) => v.app === app);
       if (!videos.length) return;

@@ -917,6 +917,17 @@ function showFallback(img, emoji){
 }
 
 /* App Store data (apps.json): an app is live when its store id is there; version, date, category and what's new */
+// Live data from ame4 (social-publisher's src/site/sync.py, hourly); the copies in this repository are the fallback.
+const LIVE = 'https://publisher.amemobile.ca/media/site/';
+async function siteData(name){
+  for (const url of [LIVE + name, name]) {
+    try {
+      const res = await fetch(url, { cache: 'no-cache', signal: AbortSignal.timeout(5000) });
+      if (res.ok) return await res.json();
+    } catch { /* try the next */ }
+  }
+  return null;
+}
 let STORE = null;
 let VIDEOS = {};   // app key -> its videos (videos.json, the YouTube channel synced daily)
 const storeId = app => app.store || (/^\d+$/.test(app.id) ? app.id : null);
@@ -925,16 +936,9 @@ const fmtDate = iso => new Date(iso).toLocaleDateString('en-CA', { year:'numeric
 const FRESH_DAYS = 14;
 
 async function loadStore(){
-  try {
-    const res = await fetch('apps.json', { cache: 'no-cache' });
-    if (!res.ok) return;
-    const data = await res.json();
-    STORE = { synced: data.synced, apps: data.apps, byId: Object.fromEntries(data.apps.map(a => [a.store, a])) };
-  } catch { STORE = null; }
-  try {
-    const res = await fetch('videos.json', { cache: 'no-cache' });
-    if (res.ok) for (const v of (await res.json()).videos) (VIDEOS[v.app] ||= []).push(v);
-  } catch { VIDEOS = {}; }
+  const [data, videos] = await Promise.all([siteData('apps.json'), siteData('videos.json')]);
+  if (data?.apps) STORE = { synced: data.synced, apps: data.apps, byId: Object.fromEntries(data.apps.map(a => [a.store, a])) };
+  for (const v of videos?.videos || []) (VIDEOS[v.app] ||= []).push(v);
 }
 
 function renderRecent(){
