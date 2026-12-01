@@ -279,6 +279,21 @@ section{padding:100px 24px}
 .app-link:hover{gap:10px;color:#fff}
 .app-links{display:flex;flex-wrap:wrap;gap:0 18px}
 .app-card.hidden{display:none}
+.app-meta{position:relative;z-index:1;font-size:.78rem;color:var(--muted);margin:-2px 0 10px;display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center}
+.app-fresh{font-size:.68rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#fff;background:var(--accent);border-radius:999px;padding:2px 8px}
+
+/* Recently updated: the newest App Store updates (apps.json, synced daily by scripts/sync-apps.py) */
+.recent{margin:0 0 40px}
+.recent h3.recent-title{font-family:'Space Grotesk',sans-serif;font-size:1.15rem;font-weight:600;margin:0 0 14px}
+.recent-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.recent-card{display:grid;grid-template-columns:52px 1fr;gap:4px 14px;align-items:start;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:16px;color:inherit;text-decoration:none;transition:transform .25s,border-color .25s}
+.recent-card:hover{transform:translateY(-3px);border-color:rgba(91,141,238,.35)}
+.recent-card img{width:52px;height:52px;border-radius:13px;grid-row:span 3;object-fit:cover}
+.recent-card .app-tag{margin:0}
+.recent-card strong{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:.95rem;line-height:1.3}
+.recent-card .when{font-size:.78rem;color:var(--muted)}
+.recent-card .note{grid-column:1/-1;font-size:.83rem;color:var(--muted);line-height:1.5;margin-top:6px}
+.recent-synced{font-size:.75rem;color:var(--muted);margin-top:10px}
 
 /* ═══════════════════════════════════════════
    ABOUT
@@ -669,6 +684,11 @@ footer{
     <div class="section-label fade-up">Portfolio</div>
     <h2 class="section-title fade-up">Our Apps</h2>
     <p class="section-sub fade-up">From inclusive visual tools to AI-powered wellness companions — every app we ship is built with care.</p>
+    <div class="recent" id="recent" hidden>
+      <h3 class="recent-title">Recently updated</h3>
+      <div class="recent-grid" id="recentGrid"></div>
+      <p class="recent-synced" id="recentSynced"></p>
+    </div>
     <div class="cats fade-up">
       <button class="cat-btn active" onclick="filterApps('all',this)">All</button>
       <button class="cat-btn" onclick="filterApps('health',this)">Health</button>
@@ -697,7 +717,7 @@ footer{
         <p style="color:var(--muted);font-size:.95rem;margin-top:14px">Learn more at <a href="https://amemobile.net/" target="_blank" rel="noopener">AMEMOBILE.NET</a>, or explore <a href="https://ruralcarejourney.com/" target="_blank" rel="noopener">Rural Care Journey’s RHTP tracker and intelligence platform</a>.</p>
         <a href="https://ruralcarejourney.com/" target="_blank" rel="noopener" class="btn-ghost" style="display:inline-flex;margin-top:4px">Explore the RHTP Tracker ↗</a>
         <div class="stat-row">
-          <div class="stat"><div class="stat-num">12+</div><div class="stat-label">Apps published</div></div>
+          <div class="stat"><div class="stat-num" id="liveCount">19</div><div class="stat-label">Apps on the App Store</div></div>
           <div class="stat"><div class="stat-num">15</div><div class="stat-label">Years building</div></div>
           <div class="stat"><div class="stat-num">4</div><div class="stat-label">Categories</div></div>
         </div>
@@ -808,12 +828,12 @@ const APPS = [
   { id:'872763741',  cat:'health',        icon:'images/icon-872763741.jpg',  fallback:'👁',  name:'20·20·20 Eye Care & Tracker',    url:'https://apps.apple.com/us/app/20-20-20-eye-care-tracker/id872763741', web:'https://amemobile.ca/20-20-20/', desc:'Build a simple eye-care habit with gentle reminders, a 20-second timer, Apple Watch support, and encouraging progress.' },
   { id:'6746279573', cat:'health',        icon:'images/icon-6746279573.jpg', fallback:'🧘',  name:'HapticMind – Meditate by Touch', url:'https://apps.apple.com/us/app/hapticmind-meditate-by-touch/id6746279573',    web:'https://haptic-mind.amemobile.ca/', desc:'Breathing you can feel. Gentle taps guide each breath on iPhone and Apple Watch, so you can meditate with your eyes closed. Free, with optional Plus.' },
   { id:'1236877005', cat:'health',        icon:'images/icon-1236877005.jpg', fallback:'π',  name:'Sleepy Pi: Fall Asleep to π',    url:'https://apps.apple.com/app/id1236877005', web:'https://amemobile.ca/sleepy-pi/', desc:'The most boring bedtime story ever told. The digits of π, read softly in your language over the sound of a real shore, slowing down as you drift off. Free, with optional Plus.' },
-  { id:'pasta',      cat:'health',        icon:'images/visual-kitchen/icon.jpg', fallback:'🍝', name:'Visual Kitchen: Shop & Cook',  soon:true, url:'https://amemobile.ca/visual-kitchen/', web:'https://amemobile.ca/visual-kitchen/', desc:'A grocery list you can see: a picture for every item, or your own photo. Quick recipes with pictured steps, printable picture lists, Simple mode and Apple Watch. No account, no ads. Free, with optional Plus.' },
+  { id:'pasta',      store:'1332498755', cat:'health', icon:'images/visual-kitchen/icon.jpg', fallback:'🍝', name:'Visual Kitchen: Shop & Cook',  url:'https://apps.apple.com/app/id1332498755', web:'https://amemobile.ca/visual-kitchen/', desc:'A grocery list you can see: a picture for every item, or your own photo. Quick recipes with pictured steps, printable picture lists, Simple mode and Apple Watch. No account, no ads. Free, with optional Plus.' },
   { id:'morning4u',  cat:'health',        icon:'images/icon-morning4u.jpg',  fallback:'☀️',  name:'Morning4U: Little Discoveries',  soon:true, url:'https://amemobile.ca/morning4u/', web:'https://amemobile.ca/morning4u/', desc:'Every morning, a little unexpected. Pip, a small felt friend, offers one small surprise to notice, appreciate or try each day. No account, no streaks, no ads. Free, with optional Plus.' },
   { id:'1306950440', cat:'ai',            icon:'images/icon-1306950440.jpg', fallback:'🔍',  name:'Nova View: Magnify & QR Check',  url:'https://apps.apple.com/app/id1306950440', web:'https://amemobile.ca/nova-view/', desc:'A magnifier that translates and reads aloud, live where the words are, in 11 languages. Every QR code is checked for scams before anything opens. On your device, no account. Free, with optional Plus.' },
   { id:'6745224568', cat:'ai',            icon:'images/icon-6745224568.jpg', fallback:'🤖',  name:'Amanda Chat',                    url:'https://apps.apple.com/us/app/amanda-chat/id6745224568',                     web:'https://amanda.amemobile.ca/', desc:'Your friendly AI chat partner. Talk about your day, your ideas, or whatever is on your mind, with fun personality quizzes coming soon.' },
   { id:'6747080826', cat:'ai',            icon:'images/icon-6747080826.jpg', fallback:'🎨',  name:'MooDoodle: Voice Mood Doodles',  url:'https://apps.apple.com/us/app/moodoodle-voice-mood-doodles/id6747080826',    desc:'Speak your mood, watch it become a vivid caricature. Voice AI meets generative art — emotional expression made joyful and uniquely yours.' },
-  { id:'bc325',      cat:'education',     icon:'images/icon-bc325.jpg',      fallback:'🏛',  name:'325 BC',                         url:'https://apps.apple.com/app/id6832237721', web:'https://325bc.amemobile.net/', desc:'Travel through the ideas that changed the world, one puzzle at a time: from ancient measurement to quantum computing. 16 epochs, all free, each with the story of how its ideas were discovered.' },
+  { id:'bc325',      store:'6832237721', cat:'education',     icon:'images/icon-bc325.jpg',      fallback:'🏛',  name:'325 BC',                         url:'https://apps.apple.com/app/id6832237721', web:'https://325bc.amemobile.net/', desc:'Travel through the ideas that changed the world, one puzzle at a time: from ancient measurement to quantum computing. 16 epochs, all free, each with the story of how its ideas were discovered.' },
   { id:'889986399',  cat:'education',     icon:'images/icon-889986399.jpg',  fallback:'🧠',  name:'3000: Word Brain Challenge',     url:'https://apps.apple.com/app/id889986399', web:'https://amemobile.ca/3000/', desc:'3,000 words, one minute a day. A word, five meanings and instant feedback, with Details for every answer, daily reminders and Apple Watch. Free, with optional Plus.' },
   { id:'384838619',  cat:'education',     icon:'images/icon-384838619.jpg',  fallback:'🔤',  name:'MagLetters',                     url:'https://apps.apple.com/us/app/magletters/id384838619', web:'https://amemobile.ca/magletters/', desc:'Magnetic letters and talking toy stickers for first words, in English, Korean, Japanese, French and Spanish. One purchase for iPad, iPhone and Mac, with no ads or in-app purchases.' },
   { id:'429988765',  cat:'education',     icon:'images/icon-429988765.jpg',  fallback:'📐',  name:'Big or Small: Brain Training',   url:'https://apps.apple.com/app/id429988765', web:'https://amemobile.ca/big-or-small/', desc:'Five calm minutes a day of spoken picture games for eight early thinking skills, now in English, Korean, Japanese, French and Spanish. A gentle garden shows parents how each skill is growing. No ads, no purchases.' },
@@ -821,12 +841,12 @@ const APPS = [
   { id:'1201264158', cat:'asd education', icon:'images/icon-1201264158.jpg', fallback:'📅',  name:'Visual Schedules',               url:'https://apps.apple.com/us/app/visual-schedules/id1201264158',                desc:'The original picture-based schedule app. Planned to retire after December 31, 2026; eligible owners can move content into Visual Cue.' },
   { id:'455248468',  cat:'asd education', icon:'images/icon-455248468.jpg',  fallback:'🏆',  name:'Visual Working For',             url:'https://apps.apple.com/us/app/visual-working-for/id455248468',               desc:'The original visual reward routine app. Planned to retire after December 31, 2026; eligible owners can move content into Visual Cue.' },
   { id:'826575958',  cat:'aac education', icon:'images/icon-826575958.jpg',  fallback:'🗣',  name:'Visual Talker',                  url:'https://apps.apple.com/us/app/visual-talker/id826575958',                    web:'https://visualtalker.com/', desc:'Simple AAC that learns how you talk. Tap once to say what you always say, on iPhone, iPad, and Mac. Works offline, with optional Plus for sync and pictures.' },
-  { id:'actually',   cat:'aac education', icon:'images/icon-actually.jpg',   fallback:'💬',  name:'Actually: My Stories',           url:'https://apps.apple.com/us/app/actually-my-stories/id1216677484', web:'https://amemobile.ca/actually/', desc:'Formerly Message Actually. Pick photos, tell the story in your own voice, and share it as a video, for children who communicate in their own way. Free, with optional Plus.' },
+  { id:'actually',   store:'1216677484', cat:'aac education', icon:'images/icon-actually.jpg',   fallback:'💬',  name:'Actually: My Stories',           url:'https://apps.apple.com/us/app/actually-my-stories/id1216677484', web:'https://amemobile.ca/actually/', desc:'Formerly Message Actually. Pick photos, tell the story in your own voice, and share it as a video, for children who communicate in their own way. Free, with optional Plus.' },
   { id:'882220839',  cat:'aac education', icon:'images/icon-882220839.jpg',  fallback:'💬',  name:'Visual Express',                 url:'https://apps.apple.com/us/app/visual-express/id882220839',                   desc:'The original picture word board with sound. Planned to retire after December 31, 2026; owners can get Visual Talker free and bring their library with them.' },
-  { id:'3strikes',   cat:'game',          icon:'images/icon-3strikes.jpg',   fallback:'⚾️',  name:'3 Strikes 2: BattleTable',       soon:true, url:'https://amemobile.ca/3strikes/', web:'https://amemobile.ca/3strikes/', desc:'Crack codes. Sink fleets. Strike, Ball, Out, the code game from Apple Watch, with Fleet Battle and BattleTable for two players on one iPad. Free, with optional Premium.' },
+  { id:'3strikes',   store:'988963521', cat:'game', icon:'images/icon-3strikes.jpg',   fallback:'⚾️',  name:'3 Strikes 2: BattleTable',       url:'https://apps.apple.com/app/id988963521', web:'https://amemobile.ca/3strikes/', desc:'Crack codes. Sink fleets. Strike, Ball, Out, the code game from Apple Watch, with Fleet Battle and BattleTable for two players on one iPad. Free, with optional Premium.' },
   { id:'last-sol',   cat:'game',          icon:'images/icon-last-sol.jpg',   fallback:'🚀',  name:'Last Sol: Mars Expedition',      soon:true, url:'https://amemobile.ca/last-sol/', web:'https://amemobile.ca/last-sol/', desc:'Every landing changes your story. Fly your own landing on Mars, build a base that works through the night, explore with your robot and collect real NASA photos. Free, with optional Plus.' },
   { id:'destroyer-defense', cat:'game',  icon:'images/icon-destroyer-defense.jpg', fallback:'🚢', name:'Destroyer Defense', soon:true, url:'https://amemobile.ca/destroyer-defense/', web:'https://amemobile.ca/destroyer-defense/', desc:'Defend your ship. Beat your high score. A retro pixel arcade shooter: drag to aim, hold to fire, from the 1940s to the stars. All three eras free, with optional Plus.' },
-  { id:'seenquest',  cat:'game',          icon:'images/icon-seenquest.jpg',  fallback:'👀',  name:'SeenQuest: Memory Games',        url:'https://apps.apple.com/app/id1114654369', web:'https://amemobile.ca/seenquest/', desc:'Look, remember, find it. I Saw It, rebuilt: the original game as I Saw It Classic, a 100-level Memory Journey and a Daily Challenge. No account, no ads. Free, with optional Premium.' },
+  { id:'seenquest',  store:'1114654369', cat:'game',          icon:'images/icon-seenquest.jpg',  fallback:'👀',  name:'SeenQuest: Memory Games',        url:'https://apps.apple.com/app/id1114654369', web:'https://amemobile.ca/seenquest/', desc:'Look, remember, find it. I Saw It, rebuilt: the original game as I Saw It Classic, a 100-level Memory Journey and a Daily Challenge. No account, no ads. Free, with optional Premium.' },
   { id:'6670708178', cat:'game',          icon:'images/icon-6670708178.jpg', fallback:'🏙',  name:'Coloring City',                  url:'https://apps.apple.com/us/app/coloring-city/id6670708178', web:'https://amemobile.ca/coloring-city/', desc:'Paint every lock, find the exit. A bright pixel platformer made by Jaey: mix colours, beat the clock and collect the stars across 40 stages, all free, on iPhone, iPad and Mac.' },
 ];
 
@@ -896,10 +916,74 @@ function showFallback(img, emoji){
   if (img.parentElement) img.parentElement.innerHTML = `<span class="app-icon-placeholder">${emoji}</span>`;
 }
 
+/* App Store data (apps.json): an app is live when its store id is there; version, date, category and what's new */
+let STORE = null;
+let VIDEOS = {};   // app key -> its videos (videos.json, the YouTube channel synced daily)
+const storeId = app => app.store || (/^\d+$/.test(app.id) ? app.id : null);
+const isSoon = app => { const sid = storeId(app); return STORE && sid ? !STORE.byId[sid] : !!app.soon; };
+const fmtDate = iso => new Date(iso).toLocaleDateString('en-CA', { year:'numeric', month:'short', day:'numeric' });
+const FRESH_DAYS = 14;
+
+async function loadStore(){
+  try {
+    const res = await fetch('apps.json', { cache: 'no-cache' });
+    if (!res.ok) return;
+    const data = await res.json();
+    STORE = { synced: data.synced, apps: data.apps, byId: Object.fromEntries(data.apps.map(a => [a.store, a])) };
+  } catch { STORE = null; }
+  try {
+    const res = await fetch('videos.json', { cache: 'no-cache' });
+    if (res.ok) for (const v of (await res.json()).videos) (VIDEOS[v.app] ||= []).push(v);
+  } catch { VIDEOS = {}; }
+}
+
+function renderRecent(){
+  if (!STORE) return;
+  const listed = APPS.filter(a => STORE.byId[storeId(a)]);
+  const recent = listed.sort((a, b) => STORE.byId[storeId(b)].updated.localeCompare(STORE.byId[storeId(a)].updated)).slice(0, 6);
+  const grid = document.getElementById('recentGrid');
+  grid.replaceChildren();
+  recent.forEach(app => {
+    const s = STORE.byId[storeId(app)];
+    const card = document.createElement('a');
+    card.className = 'recent-card fade-up';
+    card.href = app.web || s.url;
+    if (/^https?:/.test(card.getAttribute('href'))) { card.target = '_blank'; card.rel = 'noopener'; }
+    card.innerHTML = `<img alt="" loading="lazy"><span class="app-tag"></span><strong></strong><span class="when"></span><span class="note"></span>`;
+    const img = card.querySelector('img');
+    img.src = app.icon; img.onerror = () => { img.onerror = null; img.src = s.icon; };
+    card.querySelector('.app-tag').textContent = catLabel(app.cat);
+    card.querySelector('strong').textContent = app.name;
+    card.querySelector('.when').textContent = `Version ${s.version} · ${fmtDate(s.updated)}`;
+    card.querySelector('.note').textContent = s.whatsNew || app.desc.split(/(?<=\.) /)[0];
+    grid.appendChild(card);
+  });
+  document.getElementById('recentSynced').textContent = `From the App Store, ${fmtDate(STORE.synced)}.`;
+  document.getElementById('recent').hidden = false;
+  document.getElementById('liveCount').textContent = STORE.apps.length;
+  grid.querySelectorAll('.fade-up').forEach(el => fadeObserver.observe(el));
+}
+
+/* "Watch the video": the app page's video section when it has one, otherwise the newest video on YouTube. */
+function watchLink(app){
+  const key = storeId(app) || app.id;
+  const videos = VIDEOS[key] || VIDEOS[app.id];
+  if (!videos || !videos.length) return '';
+  const onSite = app.web && /^(https:\/\/amemobile\.ca)?\/[a-z0-9-]+\/$/.test(app.web);
+  const v = videos.find(x => !x.short) || videos[0];
+  const href = onSite ? `${app.web}#videos` : `https://www.youtube.com/${v.short ? 'shorts/' : 'watch?v='}${v.id}`;
+  return `<a class="app-link" href="${href}" target="_blank" rel="noopener">Watch the video ▶</a>`;
+}
+
 function renderApps(){
   const grid = document.getElementById('appsGrid');
   grid.innerHTML = '';
   APPS.forEach((app, i) => {
+    const s = STORE && STORE.byId[storeId(app)];
+    const soon = isSoon(app);
+    const url = s ? s.url : app.url;
+    const fresh = s && Date.now() - Date.parse(s.updated) < FRESH_DAYS * 86400000;
+    const meta = s ? `<div class="app-meta">${fresh ? '<span class="app-fresh">Updated</span>' : ''}<span>v${s.version} · ${fmtDate(s.updated)}</span><span>· ${s.genre}</span></div>` : '';
     const card = document.createElement('div');
     card.className = 'app-card fade-up';
     card.dataset.cat = app.cat;
@@ -908,10 +992,12 @@ function renderApps(){
       <div class="app-icon-wrap">${iconHtml(app)}</div>
       <span class="app-tag">${catLabel(app.cat)}</span>
       <h3>${app.name}</h3>
+      ${meta}
       <p>${app.desc}</p>
       <div class="app-links">
-        ${app.soon ? '<span class="app-link">Coming soon to the App Store</span>' : `<a class="app-link" href="${app.url}" target="_blank" rel="noopener">View on App Store ↗</a>`}
+        ${soon ? '<span class="app-link">Coming soon to the App Store</span>' : `<a class="app-link" href="${url}" target="_blank" rel="noopener">View on App Store ↗</a>`}
         ${app.web ? `<a class="app-link" href="${app.web}" target="_blank" rel="noopener">Website ↗</a>` : ''}
+        ${watchLink(app)}
       </div>
     `;
     grid.appendChild(card);
@@ -1023,7 +1109,7 @@ const fadeObserver = new IntersectionObserver(entries => {
 document.querySelectorAll('.fade-up').forEach(el => fadeObserver.observe(el));
 
 /* ── Init ── */
-renderApps();
+loadStore().then(() => { renderRecent(); renderApps(); });
 loadBlog();
 </script>
 </body>
