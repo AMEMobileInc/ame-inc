@@ -1,11 +1,14 @@
 /* The app's videos on its page: <section id="videos" data-app="<App Store id or page slug>" hidden></section>.
    Reads /videos.json (the YouTube channel's uploads, matched to apps by scripts/sync-apps.py, daily) and shows a
    thumbnail for each; a tap loads YouTube's privacy-enhanced player in its place, so nothing loads from YouTube
-   until someone presses play. Full tours come first, then Shorts. Stays hidden while an app has no videos. */
+   until someone presses play. Full tours come first, then Shorts. Stays hidden while an app has no videos.
+   Another site (haptic-mind.amemobile.ca) loads this script from amemobile.ca and adds data-source="https://amemobile.ca/videos.json";
+   a [data-videos-body] element inside the section, such as its own container, receives the content. */
 (function () {
   const section = document.getElementById('videos');
   if (!section) return;
   const app = section.dataset.app;
+  const body = section.querySelector('[data-videos-body]') || section;
 
   const css = `
 #videos .vids{display:flex;flex-wrap:wrap;gap:18px;align-items:flex-start}
@@ -60,7 +63,7 @@
     return fig;
   }
 
-  fetch('/videos.json', { cache: 'no-cache' })
+  fetch(section.dataset.source || '/videos.json', { cache: 'no-cache' })
     .then((r) => (r.ok ? r.json() : null))
     .then((data) => {
       const videos = (data?.videos || []).filter((v) => v.app === app);
@@ -82,7 +85,7 @@
       const shorts = videos.filter((v) => v.short).slice(0, longs.length ? 2 : 3);
       [...longs, ...shorts].forEach((v) => grid.append(card(v)));
       section.setAttribute('aria-labelledby', 'watch-title');
-      section.replaceChildren(h2, sub, grid);
+      body.replaceChildren(h2, sub, grid);
       section.hidden = false;
     })
     .catch(() => {});
