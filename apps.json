@@ -1,6 +1,48 @@
 {
- "synced": "2026-12-01T10:38:47Z",
+ "synced": "2026-12-05T13:47:01Z",
  "apps": [
+  {
+   "store": "988963521",
+   "name": "3 Strikes 2: BattleTable",
+   "version": "2.1.1",
+   "updated": "2026-12-05T01:24:41Z",
+   "released": "2015-06-12T00:18:26Z",
+   "genre": "Games",
+   "whatsNew": "Nearby games are sturdier:",
+   "price": "Free",
+   "rating": 0,
+   "ratings": 0,
+   "url": "https://apps.apple.com/app/id988963521",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f7/73/42/f773427b-93bd-bb97-9817-13f4458e470e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+  },
+  {
+   "store": "6838781510",
+   "name": "Last Sol: Mars Expedition",
+   "version": "1.0.1",
+   "updated": "2026-12-03T20:21:40Z",
+   "released": "2026-12-02T08:00:00Z",
+   "genre": "Games",
+   "whatsNew": "Play your way on iPhone: the base, the site map, the rover drive and the dashboard now work held upright too, not only sideways.",
+   "price": "Free",
+   "rating": 0,
+   "ratings": 0,
+   "url": "https://apps.apple.com/app/id6838781510",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/33/ad/78/33ad789e-a074-7e93-19bc-5878a1d58fed/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+  },
+  {
+   "store": "872763741",
+   "name": "20.20.20: Eye Care & Tracker",
+   "version": "5.3.0",
+   "updated": "2026-12-03T16:04:20Z",
+   "released": "2015-11-13T21:02:28Z",
+   "genre": "Health & Fitness",
+   "whatsNew": "Guided eye exercises during your break: Slow Blinks, Near and Far, Figure Eight, Palming, or a different one each time (Plus). Look Far stays free",
+   "price": "Free",
+   "rating": 1,
+   "ratings": 2,
+   "url": "https://apps.apple.com/app/id872763741",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/f7/45/f3f745cf-df5d-37c2-0905-5b857084019a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+  },
   {
    "store": "429988765",
    "name": "Big or Small: Brain Training",
@@ -44,20 +86,6 @@
    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/30/a3/54/30a35401-dbd5-5008-6b05-c884da147476/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
   },
   {
-   "store": "988963521",
-   "name": "3 Strikes 2: BattleTable",
-   "version": "2.1.0",
-   "updated": "2026-11-27T22:52:11Z",
-   "released": "2015-06-12T00:18:26Z",
-   "genre": "Games",
-   "whatsNew": "3 Strikes is back, rebuilt from the ground up for iPhone and iPad.",
-   "price": "Free",
-   "rating": 0,
-   "ratings": 0,
-   "url": "https://apps.apple.com/app/id988963521",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d3/a8/09/d3a809e0-6fe1-142e-a46b-4d30e52c41b9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
-  },
-  {
    "store": "6670708178",
    "name": "Coloring City: Paint & Jump",
    "version": "2.0.0",
@@ -70,20 +98,6 @@
    "ratings": 0,
    "url": "https://apps.apple.com/app/id6670708178",
    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/32/c5/5e/32c55edf-2d61-f653-feb5-9685ea7f8f02/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
-  },
-  {
-   "store": "872763741",
-   "name": "20.20.20: Eye Care & Tracker",
-   "version": "5.2.0",
-   "updated": "2026-11-27T00:10:28Z",
-   "released": "2015-11-13T21:02:28Z",
-   "genre": "Health & Fitness",
-   "whatsNew": "20.20.20 is now on the Mac, and on your Home Screen.",
-   "price": "Free",
-   "rating": 1,
-   "ratings": 2,
-   "url": "https://apps.apple.com/app/id872763741",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/d1/56/0ad15639-d0f5-81fb-dc48-cd5f9dc03a47/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
   },
   {
    "store": "6832237721",
