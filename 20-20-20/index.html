@@ -53,6 +53,7 @@ section{padding-block:56px;border-top:1px solid var(--border)}h2{font-size:clamp
 @media(max-width:860px){.hero{grid-template-columns:1fr;gap:40px;padding-block:48px 44px}.hero-art{max-width:520px;margin-inline:auto}.split{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.wrap{padding-inline:18px}section{padding-block:44px}.numbers,.cards{grid-template-columns:1fr}.gallery{grid-template-columns:1fr}.device{grid-template-columns:minmax(0,110px) minmax(0,1fr);gap:16px;padding:16px}.note{padding:22px 20px}}
 .steps{list-style:none;margin:0;padding:0;counter-reset:step;display:grid;gap:14px}.steps li{counter-increment:step;background:var(--card);border:1px solid var(--border);border-radius:16px;padding:20px 22px 20px 72px;position:relative}.steps li::before{content:counter(step);position:absolute;left:22px;top:20px;width:34px;height:34px;border-radius:50%;background:var(--accent);color:#06243a;font:700 1rem/34px 'Space Grotesk',sans-serif;text-align:center}.steps h3{font-size:1.1rem;color:#fff;margin-bottom:4px}.steps p{margin:0;color:var(--muted);font-size:.95rem}.steps .how{color:var(--text);font-size:.9rem;margin-top:6px}
+.massage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:28px;align-items:center}.massage .shots{display:grid;grid-template-columns:1fr 1fr;gap:14px}.massage .shots img{width:100%;height:auto;border-radius:26px;border:1px solid var(--border)}.massage .cards{grid-template-columns:1fr}.massage .card h3 span{display:inline-block;font:600 .72rem/1 'Inter',sans-serif;letter-spacing:.04em;text-transform:uppercase;border-radius:999px;padding:5px 9px;margin-left:8px;vertical-align:middle;background:var(--sun);color:#06243a}@media(max-width:860px){.massage{grid-template-columns:1fr}.massage .shots{max-width:460px;margin-inline:auto}}
 .tag{display:inline-block;font:600 .72rem/1 'Inter',sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#06243a;background:var(--sun);border-radius:999px;padding:5px 9px;margin-left:8px;vertical-align:middle}
 .day{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.day .card h3{display:flex;align-items:baseline;gap:10px}.day .card h3 span{color:var(--sun);font-size:.85rem;font-weight:500;font-family:'Inter',sans-serif}.card ul{margin:10px 0 0;padding-left:18px;color:var(--muted);font-size:.95rem}.card li{margin:4px 0}
 .faq details{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px 20px;margin-bottom:12px}.faq summary{cursor:pointer;font-weight:600;color:#fff}.faq summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}.faq details p{margin:10px 0 0;color:var(--muted);font-size:.95rem}
@@ -127,6 +128,22 @@ section{padding-block:56px;border-top:1px solid var(--border)}h2{font-size:clamp
       <li><h3>Blink slowly a few times</h3><p>Screen time tends to reduce blinking. A few slow, full blinks during the break help your eyes feel more comfortable.</p></li>
       <li><h3>Not a good moment? Push it, don't skip it</h3><p>On Apple Watch, tap 5 min later. The reminder comes back in five minutes, so the break moves instead of disappearing.</p></li>
     </ol>
+  </section>
+
+  <section aria-labelledby="new54">
+    <h2 id="new54">A minute to rest your eyes<span class="tag">New in 5.4</span></h2>
+    <p class="sub">Close your eyes and follow the voice. Eye Massage is a spoken minute around your eyes, chosen in Break Exercise, with Plus.</p>
+    <div class="massage">
+      <div class="shots">
+        <img src="/images/20-20-20/massage-inner.jpg" width="660" height="1434" alt="Eye Massage on iPhone: a round face with the inner ends of the eyebrows lit, and the step Gently circle the inner ends of your eyebrows" loading="lazy"/>
+        <img src="/images/20-20-20/massage-temples.jpg" width="660" height="1434" alt="Eye Massage on iPhone: the temples lit on the face, and the step Small, slow circles on your temples" loading="lazy"/>
+      </div>
+      <div class="cards">
+        <div class="card"><h3>Eye Massage <span>Plus</span></h3><p>A spoken minute with your eyes closed: gently circle your inner brows, the middle of your brows, your temples, then rest between your brows. A picture shows where, and your Apple Watch taps at each new spot. Light pressure, never on the eyes.</p></div>
+        <div class="card"><h3>Slow Blinks, spoken</h3><p>Slow Blinks is now a spoken 40 seconds, with time to rest your eyes closed and gently squeeze them shut. Prefer quiet? Turn the voice off in Settings, Break Exercise, Speak the Steps.</p></div>
+        <div class="card"><h3>Ten languages</h3><p>20.20.20 now speaks English, Japanese, Korean, German, French, Spanish, Chinese (Simplified and Traditional), Portuguese and Italian.</p></div>
+      </div>
+    </div>
   </section>
 
   <section aria-labelledby="new53">
@@ -225,7 +242,7 @@ section{padding-block:56px;border-top:1px solid var(--border)}h2{font-size:clamp
         <tr><th scope="row">Reminder interval</th><td>Every 20 minutes</td><td>20, 30, 40 or 60 minutes</td></tr>
         <tr><th scope="row">Quiet time</th><td>Mute for today, and 5 min later on Apple Watch</td><td>Also pause for 1, 2 or 4 hours</td></tr>
         <tr><th scope="row">Progress</th><td>Today, Day Streak and your daily goal</td><td>Also this week, the last 30 days and long-term trends</td></tr>
-        <tr><th scope="row">Eye exercises during a break</th><td>Look Far</td><td>Slow Blinks, Near and Far, Figure Eight, Palming, or a different one each time</td></tr>
+        <tr><th scope="row">Eye exercises during a break</th><td>Look Far</td><td>Eye Massage, Slow Blinks, Near and Far, Figure Eight, Palming, or a different one each time</td></tr>
         <tr><th scope="row">Weekly eye report</th><td>–</td><td>This week against last, with an optional Monday reminder</td></tr>
         <tr><th scope="row">Breaks that wait for your calls, on Mac</th><td>–</td><td>✓</td></tr>
         <tr><th scope="row">Achievements</th><td>–</td><td>Six to earn, from First Break to Consistency King</td></tr>
