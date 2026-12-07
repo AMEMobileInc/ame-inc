@@ -58,6 +58,7 @@ section{padding-block:56px;border-top:1px solid var(--border)}h2{font-size:clamp
 .shot{border-radius:24px;border:1px solid var(--border);box-shadow:0 18px 50px rgba(0,0,0,.35)}
 .watch-pair{display:flex;gap:16px;justify-content:center}.watch-pair img{width:150px;border-radius:34px;border:6px solid #2b2950;background:#000}
 .gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.gallery figure{margin:0}.gallery img{border-radius:18px;border:1px solid var(--border)}.gallery figcaption{color:var(--muted);font-size:.85rem;padding:8px 2px 0}
+.tag{display:inline-block;font:600 .72rem/1 'Inter',sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--accent-ink);background:var(--gold);border-radius:999px;padding:5px 9px;margin-left:10px;vertical-align:middle}
 .points{margin:16px 0 0;padding-left:20px;color:var(--muted)}.points li{margin:6px 0}.points b{color:var(--text);font-weight:600}
 .steps{list-style:none;margin:0;padding:0;counter-reset:step;display:grid;gap:14px}.steps li{counter-increment:step;background:var(--card);border:1px solid var(--border);border-radius:16px;padding:20px 22px 20px 72px;position:relative}.steps li::before{content:counter(step);position:absolute;left:22px;top:20px;width:34px;height:34px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font:700 1rem/34px 'Space Grotesk',sans-serif;text-align:center}.steps h3{font-size:1.1rem;color:#fff;margin-bottom:4px}.steps p{margin:0;color:var(--muted);font-size:.95rem}
 .compare{width:100%;border-collapse:separate;border-spacing:0;background:var(--card);border:1px solid var(--border);border-radius:16px;overflow:hidden;font-size:.95rem}.compare th,.compare td{padding:12px 16px;text-align:left;border-top:1px solid var(--border);vertical-align:top}.compare thead th{border-top:0;font-family:'Space Grotesk',sans-serif;color:#fff;font-size:1rem}.compare tbody th{font-weight:500;color:var(--text)}.compare td{color:var(--muted);width:24%}.compare td.yes{color:var(--good);font-weight:600}.compare .plus-col{color:var(--gold)}
@@ -84,6 +85,23 @@ section{padding-block:56px;border-top:1px solid var(--border)}h2{font-size:clamp
   </div>
 
   <section id="videos" data-app="889986399" hidden></section>
+
+  <section aria-labelledby="new32">
+    <div class="feature">
+      <div>
+        <h2 id="new32">Start with Today<span class="tag">New in 3.2</span></h2>
+        <p class="sub">A new first tab gathers the day's word and the day's challenge in one place.</p>
+        <ul class="points">
+          <li><b>The Daily 10:</b> ten words a day, the same for everyone. Share your result without giving any word away.</li>
+          <li><b>A Daily 10 reminder</b> at the time you choose, skipped on days you've already played.</li>
+          <li><b>Word of the Day widgets</b> for the Home Screen and the Lock Screen.</li>
+          <li><b>With Morning4U:</b> words that go with your word for the day, and Pip can say 3000's word of the day in your morning brief.</li>
+          <li><b>Smart review (Plus):</b> words come back just before you'd forget them.</li>
+        </ul>
+      </div>
+      <img class="shot" src="/images/3000/iphone-01-today.png" width="506" height="1100" loading="lazy" alt="The Today tab: the word of the day, the Daily 10, words from Morning4U and Smart review"/>
+    </div>
+  </section>
 
   <section aria-labelledby="round">
     <h2 id="round">How a round works</h2>
@@ -175,8 +193,10 @@ section{padding-block:56px;border-top:1px solid var(--border)}h2{font-size:clamp
         <tr><th scope="row">The quiz, Details, Review and search</th><td class="yes">✓</td><td class="yes">✓</td></tr>
         <tr><th scope="row">Reminders on your days, answered from the notification</th><td class="yes">✓</td><td class="yes">✓</td></tr>
         <tr><th scope="row">Apple Watch app and Word of the Day</th><td class="yes">✓</td><td class="yes">✓</td></tr>
+        <tr><th scope="row">Today, the Daily 10 and Word of the Day widgets</th><td class="yes">✓</td><td class="yes">✓</td></tr>
         <tr><th scope="row">Reverse quiz: see the meaning, choose the word</th><td>–</td><td class="yes">✓</td></tr>
         <tr><th scope="row">Practice Mistakes</th><td>–</td><td class="yes">✓</td></tr>
+        <tr><th scope="row">Smart review: words come back just before you'd forget them</th><td>–</td><td class="yes">✓</td></tr>
         <tr><th scope="row">Progress</th><td>Score and best score</td><td>Also words learned, accuracy, day streak, and the last seven days</td></tr>
         <tr><th scope="row">Day streak on your watch face</th><td>–</td><td class="yes">✓</td></tr>
         <tr><th scope="row">Five more app icons</th><td>–</td><td class="yes">✓</td></tr>
