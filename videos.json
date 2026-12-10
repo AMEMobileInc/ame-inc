@@ -1,6 +1,41 @@
 {
  "videos": [
   {
+   "id": "PsHTyzBGwAQ",
+   "app": "last-sol",
+   "title": "Last Sol on Mac: full walk-through of the first expedition, Homecoming ending",
+   "short": false,
+   "published": "2026-12-10T00:32:30+00:00"
+  },
+  {
+   "id": "GB0MYXcrLR8",
+   "app": "last-sol",
+   "title": "Last Sol: Mars Expedition is now on the Mac: land, build, explore, go home (tour)",
+   "short": false,
+   "published": "2026-12-07T00:30:37+00:00"
+  },
+  {
+   "id": "UMAI3Q5DoAA",
+   "app": "6832237721",
+   "title": "325 BC: from Euclid to quantum computing, one puzzle at a time (tour)",
+   "short": false,
+   "published": "2026-12-06T19:00:24+00:00"
+  },
+  {
+   "id": "eIW83jjC5QM",
+   "app": "6832237721",
+   "title": "325 BC: can you solve history's great ideas? 📐",
+   "short": true,
+   "published": "2026-12-06T18:45:36+00:00"
+  },
+  {
+   "id": "CHmM6GynWmw",
+   "app": "1236877005",
+   "title": "Sleepy Pi: fall asleep to the digits of π, the most boring bedtime story ever told (tour)",
+   "short": false,
+   "published": "2026-12-06T00:45:23+00:00"
+  },
+  {
    "id": "60hdYHYJZUc",
    "app": "1114654369",
    "title": "SeenQuest: Memory Games, I Saw It rebuilt, for every age (tour)",
