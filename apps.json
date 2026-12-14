@@ -1,6 +1,34 @@
 {
- "synced": "2026-12-10T14:52:14Z",
+ "synced": "2026-12-14T16:59:29Z",
  "apps": [
+  {
+   "store": "872763741",
+   "name": "20.20.20: Eye Care & Tracker",
+   "version": "5.4.4",
+   "updated": "2026-12-12T12:51:10Z",
+   "released": "2015-11-13T21:02:28Z",
+   "genre": "Health & Fitness",
+   "whatsNew": "New: Neck Reset, free for everyone. A spoken 40 seconds for your neck and shoulders: sit tall, draw your chin back, tilt each ear to your shoulder and roll…",
+   "price": "Free",
+   "rating": 1,
+   "ratings": 2,
+   "url": "https://apps.apple.com/app/id872763741",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/39/b3/ad39b3a0-2cf1-839e-fde9-bfc00796aeca/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+  },
+  {
+   "store": "1332498755",
+   "name": "Visual Kitchen: Shop & Cook",
+   "version": "1.1.1",
+   "updated": "2026-12-10T14:29:16Z",
+   "released": "2026-11-29T08:00:00Z",
+   "genre": "Food & Drink",
+   "whatsNew": "Better flyer reading.",
+   "price": "Free",
+   "rating": 0,
+   "ratings": 0,
+   "url": "https://apps.apple.com/app/id1332498755",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f6/84/47/f684470f-ce40-7ce7-06da-5e7f6c6aba60/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+  },
   {
    "store": "384838619",
    "name": "MagLetters",
@@ -14,20 +42,6 @@
    "ratings": 9,
    "url": "https://apps.apple.com/app/id384838619",
    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/c9/56/8bc956df-d744-10e5-2cc9-4039255027d9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
-  },
-  {
-   "store": "872763741",
-   "name": "20.20.20: Eye Care & Tracker",
-   "version": "5.4.2",
-   "updated": "2026-12-08T19:51:59Z",
-   "released": "2015-11-13T21:02:28Z",
-   "genre": "Health & Fitness",
-   "whatsNew": "Eye Massage on Apple Watch: a break started on the Watch now follows the exercise you chose on iPhone, shows each step, and reads the steps aloud when the…",
-   "price": "Free",
-   "rating": 1,
-   "ratings": 2,
-   "url": "https://apps.apple.com/app/id872763741",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2c/26/5a/2c265a5e-5415-c998-b78f-5042166e24cb/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
   },
   {
    "store": "6838781510",
@@ -70,20 +84,6 @@
    "ratings": 1,
    "url": "https://apps.apple.com/app/id440280028",
    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/00/5f/90005f2e-93fb-9019-8f0a-d87944c70cb4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
-  },
-  {
-   "store": "1332498755",
-   "name": "Visual Kitchen: Shop & Cook",
-   "version": "1.1.0",
-   "updated": "2026-12-05T21:30:12Z",
-   "released": "2026-11-29T08:00:00Z",
-   "genre": "Food & Drink",
-   "whatsNew": "Smart Savings is here.",
-   "price": "Free",
-   "rating": 0,
-   "ratings": 0,
-   "url": "https://apps.apple.com/app/id1332498755",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4e/d0/0a/4ed00a18-3afb-1d01-0dfa-a204eb56fa8f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
   },
   {
    "store": "988963521",

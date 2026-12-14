@@ -1,6 +1,62 @@
 {
  "videos": [
   {
+   "id": "JNX_rw3mB-A",
+   "app": "1114654369",
+   "title": "SeenQuest: can you find the picture you saw? 👀",
+   "short": true,
+   "published": "2026-12-14T00:31:03+00:00"
+  },
+  {
+   "id": "-q6sTVDKR7A",
+   "app": "826575958",
+   "title": "Visual Talker 7: simple AAC that learns how you talk (tour)",
+   "short": false,
+   "published": "2026-12-13T19:01:09+00:00"
+  },
+  {
+   "id": "J0EQNE9kJsk",
+   "app": "440280028",
+   "title": "Visual Cue for Mac: how to use it, a narrated walk-through of every tool",
+   "short": false,
+   "published": "2026-12-13T00:31:48+00:00"
+  },
+  {
+   "id": "meMrbvYZC18",
+   "app": "988963521",
+   "title": "3 Strikes 2: BattleTable, code-breaking and sea battles for one or two players (tour)",
+   "short": false,
+   "published": "2026-12-12T19:01:08+00:00"
+  },
+  {
+   "id": "NSiHEfjBmcc",
+   "app": "988963521",
+   "title": "3 Strikes 2: crack codes, sink fleets, two players on one iPad #Shorts",
+   "short": true,
+   "published": "2026-12-12T18:46:03+00:00"
+  },
+  {
+   "id": "EF1-Bmt1pyI",
+   "app": "last-sol",
+   "title": "Last Sol on Mac: how the first expedition fails, the Last Transmission ending",
+   "short": false,
+   "published": "2026-12-12T00:32:25+00:00"
+  },
+  {
+   "id": "9GWiPoDCiqs",
+   "app": "1216677484",
+   "title": "Actually: turn photos and your voice into a video story (tour)",
+   "short": false,
+   "published": "2026-12-11T19:01:21+00:00"
+  },
+  {
+   "id": "-JrhCtv-wOo",
+   "app": "384838619",
+   "title": "MagLetters 4.3: holiday letters and stickers for little hands ❄️",
+   "short": true,
+   "published": "2026-12-10T18:46:22+00:00"
+  },
+  {
    "id": "PsHTyzBGwAQ",
    "app": "last-sol",
    "title": "Last Sol on Mac: full walk-through of the first expedition, Homecoming ending",
