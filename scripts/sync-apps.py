@@ -27,7 +27,7 @@ DEVELOPER = "384838622"
 LOOKUP = f"https://itunes.apple.com/lookup?id={DEVELOPER}&entity=software&limit=200&country=us"
 CHANNEL_FEED = "https://www.youtube.com/feeds/videos.xml?channel_id=UC35aT91C7HHUsxCa538Bf6A"
 # Apps without an App Store listing yet: the title prefix and the key their page uses (data-app on #videos).
-NOT_LISTED = {"nova view": "1306950440", "destroyer defense": "destroyer-defense", "last sol": "last-sol", "morning4u": "morning4u"}
+NOT_LISTED = {"nova view": "1306950440", "destroyer defense": "destroyer-defense", "last sol": "last-sol"}
 
 
 def fetch(url: str) -> bytes:
