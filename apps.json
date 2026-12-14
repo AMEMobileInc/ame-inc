@@ -1,19 +1,33 @@
 {
- "synced": "2026-12-14T16:59:29Z",
+ "synced": "2026-12-14T17:10:24Z",
  "apps": [
+  {
+   "store": "998911211",
+   "name": "Morning4U: Little Discoveries",
+   "version": "2.0.0",
+   "updated": "2026-12-14T16:17:02Z",
+   "released": "2015-07-20T14:57:31Z",
+   "genre": "Lifestyle",
+   "whatsNew": "Morning4U is reborn.",
+   "price": "Free",
+   "rating": 0,
+   "ratings": 0,
+   "url": "https://apps.apple.com/app/id998911211",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bd/21/ee/bd21eeb6-56c3-87ba-5737-88ebfc725340/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+  },
   {
    "store": "872763741",
    "name": "20.20.20: Eye Care & Tracker",
-   "version": "5.4.4",
-   "updated": "2026-12-12T12:51:10Z",
+   "version": "5.5.0",
+   "updated": "2026-12-14T11:01:22Z",
    "released": "2015-11-13T21:02:28Z",
    "genre": "Health & Fitness",
-   "whatsNew": "New: Neck Reset, free for everyone. A spoken 40 seconds for your neck and shoulders: sit tall, draw your chin back, tilt each ear to your shoulder and roll…",
+   "whatsNew": "New with Plus: Posture with AirPods. When your head stays forward too long, a gentle voice in your AirPods reminds you to sit tall. Calibrate by voice, no…",
    "price": "Free",
    "rating": 1,
    "ratings": 2,
    "url": "https://apps.apple.com/app/id872763741",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/39/b3/ad39b3a0-2cf1-839e-fde9-bfc00796aeca/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a9/ad/51/a9ad51ae-2033-0c21-45e5-aecfff867306/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
   },
   {
    "store": "1332498755",

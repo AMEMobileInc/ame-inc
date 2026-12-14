@@ -36,6 +36,22 @@ def fetch(url: str) -> bytes:
         return res.read()
 
 
+def fresh(results: list, home_page: str) -> list:
+    """The developer list can lag days behind (an app missing, an old version): look every app up again by id, which
+    Apple serves fresh, together with any App Store id the home page lists (id:'123' or store:'123')."""
+    ids = {str(r["trackId"]) for r in results if r.get("wrapperType") == "software"}
+    ids |= set(re.findall(r"\b(?:id|store)\s*:\s*'(\d{6,})'", home_page))
+    ids = sorted(ids)
+    found = {}
+    for i in range(0, len(ids), 100):
+        url = "https://itunes.apple.com/lookup?country=us&id=" + ",".join(ids[i:i + 100])
+        for r in json.loads(fetch(url))["results"]:
+            if r.get("wrapperType") == "software":
+                found[str(r["trackId"])] = r
+    stale = [r for r in results if r.get("wrapperType") == "software" and str(r["trackId"]) not in found]
+    return list(found.values()) + stale
+
+
 def first_note(notes: str) -> str:
     """The first line of the release notes, without its bullet, cut at a word near 160 characters."""
     for line in (notes or "").splitlines():
@@ -92,7 +108,7 @@ def sync_videos(apps: list) -> None:
 
 def main() -> int:
     results = json.loads(fetch(LOOKUP))["results"]
-    apps = [r for r in results if r.get("wrapperType") == "software"]
+    apps = fresh(results, (ROOT / "index.html").read_text())
     if not apps:
         print("the App Store returned no apps; apps.json left as it is")
         return 1
