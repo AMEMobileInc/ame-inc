@@ -1,6 +1,48 @@
 {
- "synced": "2026-12-14T17:10:24Z",
+ "synced": "2026-12-15T11:40:16Z",
  "apps": [
+  {
+   "store": "1306950440",
+   "name": "Nova View: Magnify & QR Check",
+   "version": "2.0.0",
+   "updated": "2026-12-15T06:20:51Z",
+   "released": "2017-11-28T18:50:29Z",
+   "genre": "Utilities",
+   "whatsNew": "Nova View 2 is rebuilt from the ground up: a magnifier that translates and reads aloud, and checks QR codes for scams as you look. Everything stays on your…",
+   "price": "Free",
+   "rating": 5,
+   "ratings": 1,
+   "url": "https://apps.apple.com/app/id1306950440",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4b/f2/cb/4bf2cbb3-7f8e-3d2b-9491-03c87d00db30/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+  },
+  {
+   "store": "889986399",
+   "name": "3000: Word Brain Challenge",
+   "version": "3.2.1",
+   "updated": "2026-12-15T05:19:24Z",
+   "released": "2014-08-14T22:03:28Z",
+   "genre": "Education",
+   "whatsNew": "Look up in Dictionary: open any word in Apple's dictionary from its details, for the full definitions, pronunciation and word origins",
+   "price": "Free",
+   "rating": 3.2,
+   "ratings": 4,
+   "url": "https://apps.apple.com/app/id889986399",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/24/fe/e824fe01-5b93-b224-8720-a89a3a7817ff/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+  },
+  {
+   "store": "872763741",
+   "name": "20.20.20: Eye Care & Tracker",
+   "version": "5.5.1",
+   "updated": "2026-12-14T17:43:49Z",
+   "released": "2015-11-13T21:02:28Z",
+   "genre": "Health & Fitness",
+   "whatsNew": "New with Plus: Posture with AirPods. When your head stays forward too long, a gentle voice in your AirPods reminds you to sit tall. Calibrate by voice, no…",
+   "price": "Free",
+   "rating": 0,
+   "ratings": 0,
+   "url": "https://apps.apple.com/app/id872763741",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dd/f3/20/ddf32098-d4d3-1dd2-82db-1df1b1259a6e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+  },
   {
    "store": "998911211",
    "name": "Morning4U: Little Discoveries",
@@ -14,20 +56,6 @@
    "ratings": 0,
    "url": "https://apps.apple.com/app/id998911211",
    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bd/21/ee/bd21eeb6-56c3-87ba-5737-88ebfc725340/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
-  },
-  {
-   "store": "872763741",
-   "name": "20.20.20: Eye Care & Tracker",
-   "version": "5.5.0",
-   "updated": "2026-12-14T11:01:22Z",
-   "released": "2015-11-13T21:02:28Z",
-   "genre": "Health & Fitness",
-   "whatsNew": "New with Plus: Posture with AirPods. When your head stays forward too long, a gentle voice in your AirPods reminds you to sit tall. Calibrate by voice, no…",
-   "price": "Free",
-   "rating": 1,
-   "ratings": 2,
-   "url": "https://apps.apple.com/app/id872763741",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a9/ad/51/a9ad51ae-2033-0c21-45e5-aecfff867306/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
   },
   {
    "store": "1332498755",
@@ -168,20 +196,6 @@
    "ratings": 0,
    "url": "https://apps.apple.com/app/id1236877005",
    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7d/f8/e0/7df8e030-7177-8db1-5332-31b28a39ce2c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
-  },
-  {
-   "store": "889986399",
-   "name": "3000: Word Brain Challenge",
-   "version": "3.2.0",
-   "updated": "2026-11-26T01:18:33Z",
-   "released": "2014-08-14T22:03:28Z",
-   "genre": "Education",
-   "whatsNew": "Today: a new first tab with the Word of the Day, the Daily 10 and more",
-   "price": "Free",
-   "rating": 3.2,
-   "ratings": 4,
-   "url": "https://apps.apple.com/app/id889986399",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1e/2b/40/1e2b40e5-4e2a-8008-4415-64380b80dc25/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
   },
   {
    "store": "1114654369",

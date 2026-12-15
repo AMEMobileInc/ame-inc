@@ -49,7 +49,50 @@ def fresh(results: list, home_page: str) -> list:
             if r.get("wrapperType") == "software":
                 found[str(r["trackId"])] = r
     stale = [r for r in results if r.get("wrapperType") == "software" and str(r["trackId"]) not in found]
+    listed = {str(r["trackId"]) for r in stale}
+    for store in ids:
+        if store not in found and store not in listed:
+            record = from_page(store)
+            if record:
+                found[store] = record
     return list(found.values()) + stale
+
+
+def from_page(store: str) -> dict | None:
+    """An app whose page is up on the App Store but that the lookup doesn't return yet (new releases can take a day
+    there): a lookup-shaped record from the public page's structured data, or None."""
+    try:
+        page = fetch(f"https://apps.apple.com/us/app/id{store}").decode("utf-8", "replace")
+    except Exception:
+        return None
+    app = None
+    for block in re.findall(r'<script[^>]*type="application/ld\+json"[^>]*>(.*?)</script>', page, re.S):
+        try:
+            data = json.loads(block)
+        except ValueError:
+            continue
+        if data.get("@type") == "SoftwareApplication":
+            app = data
+    version = re.search(r">Version ([0-9][0-9.]*)<", page)
+    when = re.search(r'Version [0-9.]+</span>\s*<time datetime="([0-9-]+)"', page)
+    if not app or not version or not when:
+        return None
+    notes = ""
+    section = re.search(r'<section id="mostRecentVersion".*?Version [0-9.]+<', page, re.S)
+    if section:
+        para = re.search(r"<p[^>]*>(.*?)</p>", section.group(0), re.S)
+        if para:
+            notes = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", para.group(1))).replace(" more", "").strip()
+            notes = re.sub(r"^Version History\s*", "", notes)
+    price = (app.get("offers") or {}).get("price", 0)
+    rating = app.get("aggregateRating") or {}
+    genre = app.get("genre") or ["Utilities"]
+    day = when.group(1) + "T00:00:00Z"
+    return {"wrapperType": "software", "trackId": int(store), "trackName": app.get("name", ""), "version": version.group(1),
+            "currentVersionReleaseDate": day, "releaseDate": day, "primaryGenreName": genre[0] if isinstance(genre, list) else genre,
+            "releaseNotes": notes, "formattedPrice": "Free" if not price else f"${price}",
+            "averageUserRating": rating.get("ratingValue") or 0, "userRatingCount": rating.get("reviewCount") or 0,
+            "artworkUrl512": re.sub(r"/[0-9]+x[0-9]+[a-z]*\.(png|jpg)$", "/512x512bb.jpg", app.get("image", ""))}
 
 
 def first_note(notes: str) -> str:
