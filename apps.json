@@ -1,6 +1,48 @@
 {
- "synced": "2026-12-15T11:40:16Z",
+ "synced": "2026-12-17T10:55:15Z",
  "apps": [
+  {
+   "store": "384838619",
+   "name": "MagLetters",
+   "version": "4.3.2",
+   "updated": "2026-12-16T17:42:51Z",
+   "released": "2010-08-04T21:30:40Z",
+   "genre": "Education",
+   "whatsNew": "Holiday Letters: open the Holiday board straight from the App Store event",
+   "price": "$1.99",
+   "rating": 0,
+   "ratings": 0,
+   "url": "https://apps.apple.com/app/id384838619",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dc/fc/ba/dcfcba6f-aa1a-eec6-7e13-1fe40e1bcc31/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+  },
+  {
+   "store": "1236877005",
+   "name": "Sleepy Pi: Fall Asleep to π",
+   "version": "3.1.1",
+   "updated": "2026-12-16T17:06:26Z",
+   "released": "2017-06-14T12:35:31Z",
+   "genre": "Health & Fitness",
+   "whatsNew": "Fixed: the shore could go silent after a minute or two. Now it keeps going as long as your night does.",
+   "price": "Free",
+   "rating": 0,
+   "ratings": 0,
+   "url": "https://apps.apple.com/app/id1236877005",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/16/ad/58/16ad5809-a18c-df46-d927-6001fedff8d3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+  },
+  {
+   "store": "872763741",
+   "name": "20.20.20: Eye Care & Tracker",
+   "version": "5.6.0",
+   "updated": "2026-12-15T23:46:34Z",
+   "released": "2015-11-13T21:02:28Z",
+   "genre": "Health & Fitness",
+   "whatsNew": "New to 20.20.20? A short welcome explains the 20-20-20 rule, sets your screen hours and guides you through your first break",
+   "price": "Free",
+   "rating": 0,
+   "ratings": 0,
+   "url": "https://apps.apple.com/app/id872763741",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bc/c6/70/bcc670a8-f99d-fc64-763b-a7cb8850981c/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+  },
   {
    "store": "1306950440",
    "name": "Nova View: Magnify & QR Check",
@@ -24,24 +66,10 @@
    "genre": "Education",
    "whatsNew": "Look up in Dictionary: open any word in Apple's dictionary from its details, for the full definitions, pronunciation and word origins",
    "price": "Free",
-   "rating": 3.2,
-   "ratings": 4,
-   "url": "https://apps.apple.com/app/id889986399",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/24/fe/e824fe01-5b93-b224-8720-a89a3a7817ff/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
-  },
-  {
-   "store": "872763741",
-   "name": "20.20.20: Eye Care & Tracker",
-   "version": "5.5.1",
-   "updated": "2026-12-14T17:43:49Z",
-   "released": "2015-11-13T21:02:28Z",
-   "genre": "Health & Fitness",
-   "whatsNew": "New with Plus: Posture with AirPods. When your head stays forward too long, a gentle voice in your AirPods reminds you to sit tall. Calibrate by voice, no…",
-   "price": "Free",
    "rating": 0,
    "ratings": 0,
-   "url": "https://apps.apple.com/app/id872763741",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dd/f3/20/ddf32098-d4d3-1dd2-82db-1df1b1259a6e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+   "url": "https://apps.apple.com/app/id889986399",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/24/fe/e824fe01-5b93-b224-8720-a89a3a7817ff/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
   },
   {
    "store": "998911211",
@@ -70,20 +98,6 @@
    "ratings": 0,
    "url": "https://apps.apple.com/app/id1332498755",
    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f6/84/47/f684470f-ce40-7ce7-06da-5e7f6c6aba60/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
-  },
-  {
-   "store": "384838619",
-   "name": "MagLetters",
-   "version": "4.3.0",
-   "updated": "2026-12-09T04:11:07Z",
-   "released": "2010-08-04T21:30:40Z",
-   "genre": "Education",
-   "whatsNew": "New Holiday stickers: a snowman, gift, reindeer, penguin and 12 more, each named in all five languages",
-   "price": "$1.99",
-   "rating": 2.7,
-   "ratings": 9,
-   "url": "https://apps.apple.com/app/id384838619",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/c9/56/8bc956df-d744-10e5-2cc9-4039255027d9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
   },
   {
    "store": "6838781510",
@@ -182,20 +196,6 @@
    "ratings": 0,
    "url": "https://apps.apple.com/app/id6746279573",
    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/72/89/167289e1-9696-c690-43c6-232041fb1f12/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
-  },
-  {
-   "store": "1236877005",
-   "name": "Sleepy Pi: Fall Asleep to π",
-   "version": "3.1.0",
-   "updated": "2026-11-26T02:46:29Z",
-   "released": "2017-06-14T12:35:31Z",
-   "genre": "Health & Fitness",
-   "whatsNew": "More endless numbers with Plus: τ, e, the golden ratio φ, √2, and prime numbers that never run out. Each comes with a short introduction, and you can search…",
-   "price": "Free",
-   "rating": 0,
-   "ratings": 0,
-   "url": "https://apps.apple.com/app/id1236877005",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7d/f8/e0/7df8e030-7177-8db1-5332-31b28a39ce2c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
   },
   {
    "store": "1114654369",

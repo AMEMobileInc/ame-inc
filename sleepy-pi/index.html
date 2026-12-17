@@ -65,6 +65,7 @@ section{scroll-margin-top:72px;padding-block:56px;border-top:1px dashed var(--bo
 .points{margin:16px 0 0;padding-left:20px;color:var(--muted)}.points li{margin:6px 0}.points b{color:var(--text);font-weight:600}
 .steps{list-style:none;margin:0;padding:0;counter-reset:step;display:grid;gap:14px}.steps li{counter-increment:step;background:var(--card);border:1px solid var(--border);border-radius:18px;padding:20px 22px 20px 72px;position:relative}.steps li::before{content:counter(step);position:absolute;left:22px;top:20px;width:34px;height:34px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font:700 1rem/34px 'Inter',sans-serif;text-align:center}.steps h3{font-size:1.1rem;margin-bottom:4px}.steps p{margin:0;color:var(--muted);font-size:.95rem}
 .faq details{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px 20px;margin-bottom:12px}.faq summary{cursor:pointer;font-weight:600}.faq summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}.faq details p{margin:10px 0 0;color:var(--muted);font-size:.95rem}
+.tag{display:inline-block;font:600 .72rem/1 'Inter',system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--accent-ink);background:var(--accent);border-radius:999px;padding:5px 9px;margin-left:8px;vertical-align:middle}
 .banner{border-radius:20px;border:1px solid var(--border)}
 .footer{border-top:1px solid var(--border);padding:28px 24px calc(28px + env(safe-area-inset-bottom));text-align:center;color:var(--muted);font-size:.85rem}.footer a{color:var(--muted);margin:0 8px}
 @media(max-width:860px){.hero{grid-template-columns:1fr;gap:40px;padding-block:48px 44px}.feature,.feature.flip{grid-template-columns:1fr;gap:28px}.feature.flip .shot{order:0}.shot{max-width:300px;margin-inline:auto}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -83,7 +84,7 @@ section{scroll-margin-top:72px;padding-block:56px;border-top:1px dashed var(--bo
       <a class="badge" href="https://apps.apple.com/app/id1236877005" target="_blank" rel="noopener">Download on the App Store ↗</a>
       <p class="fine">For iPhone, iPad and iPhone Duo. Free, with optional Sleepy Pi Plus. No account, no ads, no tracking.</p>
     </div>
-    <img class="hero-shot" src="/images/sleepy-pi/iphone-03-night.jpg" width="506" height="1100" alt="A night in Sleepy Pi: a large 3 over a dim beach at dusk, the 16th digit of 314"/>
+    <img class="hero-shot" src="/images/sleepy-pi/v311-night.jpg" width="506" height="1100" alt="A night in Sleepy Pi: a large 0 over a dim beach at dusk, the 312th digit of 3,141, with every digit so far gathered below it"/>
   </div>
 
   <section id="videos" data-app="1236877005" hidden></section>
@@ -92,9 +93,22 @@ section{scroll-margin-top:72px;padding-block:56px;border-top:1px dashed var(--bo
     <h2 id="how">How a night goes</h2>
     <p class="sub">Choose how far to go, lie back, and let the digits drift past.</p>
     <div class="numbers">
-      <div class="number"><strong>314</strong><h3>Pick a distance</h3><p>314 digits is about ten minutes. Go to 3141 or 31415 on longer nights.</p></div>
+      <div class="number"><strong>314</strong><h3>Pick a distance</h3><p>314 digits is about ten minutes, and 3141 is for a longer night. Plus goes on to 31,415 and beyond.</p></div>
       <div class="number"><strong>3.14</strong><h3>It slows with you</h3><p>The pace slows, the screen dims and the voice fades as you near the end.</p></div>
       <div class="number"><strong>zZ</strong><h3>It notices you're asleep</h3><p>When the room has been dark and still for a while, Sleepy Pi stops and remembers the night.</p></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="new311">
+    <h2 id="new311">A fuller, quieter night<span class="tag">New in 3.1.1</span></h2>
+    <p class="sub">The shore now keeps going as long as your night does, and the numbers have more room to drift.</p>
+    <div class="cards">
+      <div class="card"><h3>The numbers fill the screen</h3><p>Every digit you've passed gathers below the big one. When the screen is full, the oldest quietly slips away.</p></div>
+      <div class="card"><h3>All night long <span class="tag">Plus</span></h3><p>The shore can play on after you fall asleep, for up to 8 hours.</p></div>
+      <div class="card"><h3>Night colours <span class="tag">Plus</span></h3><p>Ember red, ocean, forest, or pure black, for the darkest of rooms.</p></div>
+      <div class="card"><h3>Begin at your birthday <span class="tag">Plus</span></h3><p>Find your birthday in π, and start the night right there.</p></div>
+      <div class="card"><h3>Your own mix <span class="tag">Plus</span></h3><p>White, pink or brown noise, softly under the waves.</p></div>
+      <div class="card"><h3>A tune for every prime <span class="tag">Plus</span></h3><p>Prime numbers play every digit, so each one has its own little tune.</p></div>
     </div>
   </section>
 
@@ -105,23 +119,23 @@ section{scroll-margin-top:72px;padding-block:56px;border-top:1px dashed var(--bo
         <p class="sub">The digits are read by the voices built into your iPhone, hushed and slowed, like someone reading in the next room.</p>
         <ul class="points">
           <li><b>Voice, Notes or both:</b> each digit can be a note from a music box or a piano. The tune of π.</li>
-          <li><b>Soft, Distant or Natural:</b> pick how close the voice sounds.</li>
+          <li><b>Soft or Natural:</b> pick how close the voice sounds. Distant, like the next room, comes with Plus.</li>
           <li><b>Your language:</b> your device's language and English are free; more than thirty with Plus.</li>
         </ul>
       </div>
-      <img class="shot" src="/images/sleepy-pi/iphone-02-tonight.jpg" width="506" height="1100" loading="lazy" alt="Tonight: how far to go, and how each digit sounds"/>
+      <img class="shot" src="/images/sleepy-pi/v311-tonight.jpg" width="506" height="1100" loading="lazy" alt="Tonight: which endless number, how far to go, and how each digit sounds"/>
     </div>
   </section>
 
   <section aria-labelledby="shore">
     <div class="feature flip">
-      <img class="shot" src="/images/sleepy-pi/iphone-01-welcome.jpg" width="506" height="1100" loading="lazy" alt="The Sleepy Pi welcome screen"/>
+      <img class="shot" src="/images/sleepy-pi/v311-welcome.jpg" width="506" height="1100" loading="lazy" alt="The Sleepy Pi welcome screen"/>
       <div>
         <h2 id="shore">The sound of a real shore</h2>
         <p class="sub">Beach videos from Cape Breton and the Bay of Fundy are the room's white noise.</p>
         <ul class="points">
           <li><b>Seen or just heard:</b> let the picture glow dimly behind the digits, or hide it and listen to the waves.</li>
-          <li><b>No seams:</b> each pass blends into the next, so the sea never stops.</li>
+          <li><b>No seams:</b> each pass blends into the next, so the sea never stops while you listen.</li>
           <li><b>Offline:</b> videos are kept on your device after the first night. Plain white noise is made on the device and never loops.</li>
         </ul>
       </div>
@@ -135,11 +149,12 @@ section{scroll-margin-top:72px;padding-block:56px;border-top:1px dashed var(--bo
         <p class="sub">For the daytime, too.</p>
         <ul class="points">
           <li><b>Find your birthday</b> in the first million digits.</li>
-          <li><b>Look up any number,</b> like 2718 or 0000.</li>
+          <li><b>Look up any number,</b> like 2718 or 0000, or ask whether it's prime.</li>
+          <li><b>More endless numbers:</b> τ, e, the golden ratio φ, √2 and the primes, with Plus.</li>
           <li><b>A little π trivia</b> each night.</li>
         </ul>
       </div>
-      <img class="shot" src="/images/sleepy-pi/iphone-04-pi.jpg" width="506" height="1100" loading="lazy" alt="Find your birthday in π: where 0314 and 1403 first appear"/>
+      <img class="shot" src="/images/sleepy-pi/v311-pi.jpg" width="506" height="1100" loading="lazy" alt="Find your birthday in π: where 0314 and 1403 first appear"/>
     </div>
   </section>
 
@@ -148,26 +163,29 @@ section{scroll-margin-top:72px;padding-block:56px;border-top:1px dashed var(--bo
     <p class="sub">See how many minutes it took to fall asleep, how far into π you got, your streak and your farthest night.</p>
     <img class="banner" src="/images/sleepy-pi/header.jpg" width="1920" height="823" loading="lazy" alt="Sleepy Pi: digits of π over a night sky"/>
     <div class="gallery" style="margin-top:20px">
-      <figure><img src="/images/sleepy-pi/iphone-05-nights.jpg" width="506" height="1100" loading="lazy" alt="Nights: 13 nights, a streak of 5, 16 minutes to sleep"/><figcaption>Your nights.</figcaption></figure>
-      <figure><img src="/images/sleepy-pi/iphone-03-night.jpg" width="506" height="1100" loading="lazy" alt="A digit over the shore at night"/><figcaption>A digit per heartbeat.</figcaption></figure>
-      <figure><img src="/images/sleepy-pi/iphone-06-plus.jpg" width="506" height="1100" loading="lazy" alt="Sleepy Pi Plus"/><figcaption>Sleepy Pi Plus.</figcaption></figure>
-      <figure><img src="/images/sleepy-pi/ipad-04-pi.jpg" width="825" height="1100" loading="lazy" alt="Find your birthday in π on iPad"/><figcaption>iPad: the world of π.</figcaption></figure>
+      <figure><img src="/images/sleepy-pi/v311-nights.jpg" width="506" height="1100" loading="lazy" alt="Nights: 13 nights, a streak of 5, 16 minutes to sleep"/><figcaption>Your nights.</figcaption></figure>
+      <figure><img src="/images/sleepy-pi/v311-ember.jpg" width="506" height="1100" loading="lazy" alt="A night in ember red: a large 3 on a dark screen, the 432nd digit of 3,141"/><figcaption>Ember, a night colour in Plus.</figcaption></figure>
+      <figure><img src="/images/sleepy-pi/v311-primes.jpg" width="506" height="1100" loading="lazy" alt="The prime number 557 over the shore, with the primes before it in columns"/><figcaption>The primes, with Plus.</figcaption></figure>
+      <figure><img src="/images/sleepy-pi/v311-ipad-pi.jpg" width="825" height="1100" loading="lazy" alt="Find your birthday in π on iPad"/><figcaption>iPad: the world of π.</figcaption></figure>
     </div>
   </section>
 
   <section aria-labelledby="plus">
     <h2 id="plus">Free, or Plus?</h2>
-    <p class="sub">Everything you need for a night is free. Sleepy Pi Plus opens the rest of the collection: $0.99 a month, $9.99 a year, or once for life. If you bought Sleepy Pi back when it was a paid app, Plus is already yours.</p>
+    <p class="sub">Free gets you to sleep: π, your language, two shorter nights, a real shore or white noise, and a music box or piano. Plus can play on until morning, and makes the night your own.</p>
     <div class="cards">
-      <div class="card"><h3>Every voice</h3><p>Digits in more than thirty languages, and your pick of voice.</p></div>
-      <div class="card"><h3>Every shore</h3><p>All six Atlantic shores, with pink and brown noise, and the soft bell and warm pad in major and minor.</p></div>
-      <div class="card"><h3>Longer nights</h3><p>The marathon and the endless night: 314159 digits, or all one million. Plus charts of your nights, with export.</p></div>
+      <div class="card"><h3>Stays with you all night</h3><p>The shore plays on after you fall asleep, for up to 8 hours, with white, pink or brown noise under the waves if you like.</p></div>
+      <div class="card"><h3>Every voice and shore</h3><p>Digits in more than thirty languages, your pick of voice, all six Atlantic shores, the soft bell, the warm pad and more scales.</p></div>
+      <div class="card"><h3>Longer nights, more numbers</h3><p>31,415 digits, 314,159, or all one million. Count τ, e, φ, √2 or the primes, and see charts of your nights, with export.</p></div>
     </div>
+    <p class="fine">$9.99 a year with a free week for new subscribers, $0.99 a month, or $29.99 once for life (US prices). If you bought Sleepy Pi back when it was a paid app, Plus is already yours.</p>
   </section>
 
   <section aria-labelledby="faq" class="faq">
     <h2 id="faq">Questions</h2>
     <details><summary>I bought Sleepy Pi years ago. Do I pay again?</summary><p>No. Update the app and Plus is already unlocked as an Original Supporter. If it isn't, open Settings and tap Restore Purchases.</p></details>
+    <details><summary>The 31,415 goal, Fundy Creek or the Distant voice used to be free. Did I lose them?</summary><p>No. If you already had Sleepy Pi before 3.1.1, they stay free for you on that device. For new downloads they come with Plus.</p></details>
+    <details><summary>The shore went quiet after a minute or two.</summary><p>That was a bug in earlier versions. Update to 3.1.1 and it keeps going as long as your night does.</p></details>
     <details><summary>Does it need an internet connection?</summary><p>Only for the first night with each beach video, and to buy or restore Plus. After that everything works offline.</p></details>
     <details><summary>Is there an account, or ads?</summary><p>Neither. No sign-in, no advertising and no tracking. Your nights stay on your device.</p></details>
     <details><summary>Is Sleepy Pi a medical product?</summary><p>No. It's a calm, boring way to wind down, not a treatment for insomnia or any other condition.</p></details>
