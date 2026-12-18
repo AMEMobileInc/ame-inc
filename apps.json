@@ -1,6 +1,34 @@
 {
- "synced": "2026-12-17T10:55:15Z",
+ "synced": "2026-12-18T12:02:59Z",
  "apps": [
+  {
+   "store": "872763741",
+   "name": "20.20.20: Eye Care & Tracker",
+   "version": "5.8.0",
+   "updated": "2026-12-18T00:27:46Z",
+   "released": "2015-11-13T21:02:28Z",
+   "genre": "Health & Fitness",
+   "whatsNew": "20.20.20 is now on iPad, with the same Plus: your day beside your progress, and a big countdown you can read from across the desk",
+   "price": "Free",
+   "rating": 0,
+   "ratings": 0,
+   "url": "https://apps.apple.com/us/app/20-20-20-eye-care-tracker/id872763741",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/19/41/a5/1941a5e9-243f-380f-e8a9-49a58b0ebc8f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+  },
+  {
+   "store": "988963521",
+   "name": "3 Strikes 2: BattleTable",
+   "version": "2.2.0",
+   "updated": "2026-12-17T23:12:34Z",
+   "released": "2015-06-12T00:18:26Z",
+   "genre": "Games",
+   "whatsNew": "Holiday Game Table: from December 22 to January 3, play face to face on one iPad or on two devices nearby, and earn a holiday badge",
+   "price": "Free",
+   "rating": 0,
+   "ratings": 0,
+   "url": "https://apps.apple.com/us/app/3-strikes-2-battletable/id988963521",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a4/3c/78/a43c787b-a98c-89a7-6d83-a4995d6019ff/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+  },
   {
    "store": "384838619",
    "name": "MagLetters",
@@ -28,20 +56,6 @@
    "ratings": 0,
    "url": "https://apps.apple.com/us/app/sleepy-pi-fall-asleep-to-%CF%80/id1236877005",
    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/16/ad/58/16ad5809-a18c-df46-d927-6001fedff8d3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
-  },
-  {
-   "store": "872763741",
-   "name": "20.20.20: Eye Care & Tracker",
-   "version": "5.6.0",
-   "updated": "2026-12-15T23:46:34Z",
-   "released": "2015-11-13T21:02:28Z",
-   "genre": "Health & Fitness",
-   "whatsNew": "New to 20.20.20? A short welcome explains the 20-20-20 rule, sets your screen hours and guides you through your first break",
-   "price": "Free",
-   "rating": 0,
-   "ratings": 0,
-   "url": "https://apps.apple.com/us/app/20-20-20-eye-care-tracker/id872763741",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bc/c6/70/bcc670a8-f99d-fc64-763b-a7cb8850981c/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
   },
   {
    "store": "1306950440",
@@ -140,20 +154,6 @@
    "ratings": 1,
    "url": "https://apps.apple.com/us/app/visual-cue/id440280028",
    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/00/5f/90005f2e-93fb-9019-8f0a-d87944c70cb4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
-  },
-  {
-   "store": "988963521",
-   "name": "3 Strikes 2: BattleTable",
-   "version": "2.1.1",
-   "updated": "2026-12-05T01:24:41Z",
-   "released": "2015-06-12T00:18:26Z",
-   "genre": "Games",
-   "whatsNew": "Nearby games are sturdier:",
-   "price": "Free",
-   "rating": 0,
-   "ratings": 0,
-   "url": "https://apps.apple.com/us/app/3-strikes-2-battletable/id988963521",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f7/73/42/f773427b-93bd-bb97-9817-13f4458e470e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
   },
   {
    "store": "429988765",
