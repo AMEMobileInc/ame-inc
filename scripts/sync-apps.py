@@ -170,7 +170,7 @@ def main() -> int:
             "price": r.get("formattedPrice", ""),
             "rating": round(r.get("averageUserRating") or 0, 1),
             "ratings": r.get("userRatingCount") or 0,
-            "url": f"https://apps.apple.com/app/id{store}",
+            "url": (r.get("trackViewUrl") or f"https://apps.apple.com/us/app/id{store}").split("?")[0],  # the address with the app's name
             "icon": (r.get("artworkUrl512") or r.get("artworkUrl100") or ""),
         })
         icon = ROOT / "images" / f"icon-{store}.jpg"
