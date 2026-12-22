@@ -73,10 +73,14 @@ section{scroll-margin-top:72px;padding-block:56px;border-top:1px dashed var(--bo
 .mailband{text-align:center;background:var(--card);border:1px solid var(--border);border-radius:24px;padding:40px 24px;margin-bottom:56px}.mailband h2{margin-bottom:8px}.mailband p{color:var(--muted);margin:0 0 16px}.mailbig{font-size:clamp(1.4rem,4.5vw,2.1rem);font-weight:700;color:var(--accent)}
 @media(max-width:860px){.apps4{grid-template-columns:1fr}.uses{grid-template-columns:1fr 1fr}.snav a:not(.mail){display:none}}
 @media(max-width:560px){.uses{grid-template-columns:1fr}}
+.keys{overflow-x:auto}.keys table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--border);border-radius:16px;overflow:hidden}
+.keys th,.keys td{text-align:left;padding:12px 16px;border-bottom:1px solid var(--border);vertical-align:top;font-size:.95rem}.keys th{font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.keys tr:last-child td{border-bottom:none}.keys code,.plist code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.88em}
+.plist{background:#1f1b2e;color:#f4f1ff;border-radius:14px;padding:16px 20px;overflow-x:auto;margin:16px 0 8px}
 </style>
 </head>
 <body>
-<nav><div class="nav-inner"><a class="brand" href="/">AME Mobile Inc.</a><div class="snav"><a href="#apps">Apps</a><a href="#uses">In the classroom</a><a href="#buy">How to buy</a><a href="#privacy">Privacy</a><a class="mail" href="mailto:info@amemobile.ca?subject=Schools">Email us</a></div></div></nav>
+<nav><div class="nav-inner"><a class="brand" href="/">AME Mobile Inc.</a><div class="snav"><a href="#apps">Apps</a><a href="#uses">In the classroom</a><a href="#buy">How to buy</a><a href="#privacy">Privacy</a><a href="#it">For IT</a><a class="mail" href="mailto:info@amemobile.ca?subject=Schools">Email us</a></div></div></nav>
 
 <main class="wrap">
   <div class="hero" style="grid-template-columns:1fr">
@@ -177,6 +181,27 @@ section{scroll-margin-top:72px;padding-block:56px;border-top:1px dashed var(--bo
       <div class="number"><h3>Nothing to buy for children</h3><p>Every classroom feature is in the purchase. Visual Talker Plus and Visual Cue Plus, for Cloud sync between devices, are optional and not needed in school.</p></div>
     </div>
     <p class="fine">Read our <a href="/privacy/">privacy policy</a>.</p>
+  </section>
+
+  <section id="it" aria-labelledby="it-h">
+    <h2 id="it-h">For IT teams: set the apps up from device management</h2>
+    <p class="sub">All four apps read the same Managed App Configuration keys. Add them to the app's configuration in your MDM (such as Jamf School, Microsoft Intune, Mosyle or Kandji), and the apps follow them on every assigned iPad. Leave a key out and the app decides as usual.</p>
+    <div class="keys">
+      <table>
+        <thead><tr><th>Key</th><th>Type</th><th>What it does</th></tr></thead>
+        <tbody>
+          <tr><td><code>language</code></td><td>String</td><td>The language the app speaks: <code>en</code>, <code>fr</code>, <code>es</code>, <code>ko</code>, <code>ja</code> and more, or a voice such as <code>fr-CA</code> or <code>en-GB</code>. In MagLetters and Big or Small it sets the board and players' language.</td></tr>
+          <tr><td><code>hideLinks</code></td><td>Boolean</td><td>No rating prompts, no purchase offers and no links out of the app (website, support, share, write a review).</td></tr>
+          <tr><td><code>editLock</code></td><td>Boolean</td><td>Visual Talker: words and sentences can be spoken but not added, changed or deleted, and the switch can't be turned off on the iPad. The other apps' settings always ask a grown-up's question first.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <pre class="plist"><code>&lt;dict&gt;
+  &lt;key&gt;language&lt;/key&gt;&lt;string&gt;fr-CA&lt;/string&gt;
+  &lt;key&gt;hideLinks&lt;/key&gt;&lt;true/&gt;
+  &lt;key&gt;editLock&lt;/key&gt;&lt;true/&gt;
+&lt;/dict&gt;</code></pre>
+    <p class="fine">These keys arrive with the next update of each app. Questions from your IT team? Email <a href="mailto:info@amemobile.ca?subject=School%20IT">info@amemobile.ca</a>.</p>
   </section>
 
   <section id="tips" aria-labelledby="tips-h">
