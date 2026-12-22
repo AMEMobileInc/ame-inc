@@ -209,6 +209,26 @@ nav{
 .announcement-card p{color:var(--muted);font-size:.92rem;max-width:720px}
 .announcement-card .btn-primary{padding:11px 18px;font-size:.88rem}
 .announcement-card + .retirement-note + .announcement-card{margin-top:22px}
+#schools{padding-top:40px}
+.schools-box{border:1px solid rgba(52,211,153,.28);border-radius:24px;padding:36px;background:linear-gradient(135deg,rgba(52,211,153,.10),rgba(91,141,238,.08))}
+.schools-head{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:end;margin-bottom:28px}
+.schools-head .section-label{color:var(--accent3)}
+.schools-head .section-sub{margin:0;max-width:640px}
+.schools-ctas{display:flex;flex-direction:column;gap:10px;align-items:stretch;text-align:center}
+.schools-apps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.school-app{display:flex;flex-direction:column;gap:12px;background:var(--card);border:1px solid var(--border);border-radius:16px;padding:18px;transition:transform .25s,border-color .25s}
+.school-app:hover{transform:translateY(-3px);border-color:rgba(52,211,153,.45)}
+.school-app img{width:56px;height:56px;border-radius:13px}
+.school-app h3{font-family:'Space Grotesk',sans-serif;font-size:1.05rem}
+.school-app .use{color:var(--accent3);font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin:2px 0 6px}
+.school-app p{color:var(--muted);font-size:.86rem}
+@media(max-width:900px){.schools-apps{grid-template-columns:repeat(2,minmax(0,1fr))}.schools-head{grid-template-columns:1fr}.schools-ctas{flex-direction:row;flex-wrap:wrap}}
+@media(max-width:520px){.schools-box{padding:24px 18px}.schools-apps{grid-template-columns:1fr}.school-app{flex-direction:row;align-items:flex-start}}
+.footer-apps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 28px;width:100%;max-width:900px;text-align:left;padding:8px 0 18px;border-bottom:1px solid var(--border)}
+.footer-apps h3{font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text);margin-bottom:10px}
+.footer-apps a{display:block;padding:4px 0;transition:color .2s}
+.footer-apps a:hover{color:#fff}
+@media(max-width:700px){.footer-apps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .retirement-note{margin-top:14px;color:var(--muted);font-size:.82rem;text-align:center}
 .retirement-note strong{color:var(--text)}
 
@@ -343,7 +363,11 @@ section{padding:100px 24px}
 /* ═══════════════════════════════════════════
    CONTACT
 ═══════════════════════════════════════════ */
-.contact-wrap{max-width:600px;margin:0 auto;text-align:center}
+.contact-wrap{max-width:680px;margin:0 auto;text-align:center}
+.contact-mail{margin-top:32px;background:var(--card);border:1px solid var(--border);border-radius:20px;padding:34px 24px}
+.contact-address{display:inline-block;font-family:'Space Grotesk',sans-serif;font-size:clamp(1.5rem,5vw,2.3rem);font-weight:700;background:linear-gradient(135deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.contact-choices{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:22px}
+.contact-choices a{padding:11px 18px;font-size:.9rem}
 .contact-form{
   background:var(--card);border:1px solid var(--border);
   border-radius:20px;padding:40px;text-align:left;margin-top:40px;
@@ -624,15 +648,16 @@ footer{
   <!-- Desktop nav links (hidden on mobile via CSS) -->
   <div class="nav-links" id="navLinks">
     <a href="#apps"    onclick="closeMenu()">Apps</a>
+    <a href="/schools/" onclick="closeMenu()">Schools</a>
     <a href="#about"   onclick="closeMenu()">About</a>
     <a href="#blog"    onclick="closeMenu()">Blog</a>
     <a href="#contact" onclick="closeMenu()">Contact</a>
     <!-- shown ONLY when mobile menu is open -->
-    <a href="#contact" class="nav-cta-mobile" onclick="closeMenu()">Get in Touch</a>
+    <a href="mailto:info@amemobile.ca" class="nav-cta-mobile" onclick="closeMenu()">Email us</a>
   </div>
 
   <!-- Desktop-only CTA (hidden on mobile) -->
-  <a href="#contact" id="desktopCta">Get in Touch</a>
+  <a href="mailto:info@amemobile.ca" id="desktopCta">Email us</a>
 
   <!-- Hamburger (hidden on desktop) -->
   <button class="nav-toggle" id="navToggle" onclick="toggleMenu()" aria-label="Open menu">☰</button>
@@ -704,6 +729,30 @@ footer{
 </section>
 
 <!-- ABOUT -->
+<section id="schools" aria-labelledby="schools-title">
+  <div class="container">
+    <div class="schools-box fade-up">
+      <div class="schools-head">
+        <div>
+          <div class="section-label">For Schools</div>
+          <h2 id="schools-title" class="section-title">Apps for the classroom,<br>bought once in Apple School Manager</h2>
+          <p class="section-sub">For special education, speech therapy and the early years. Everything is included in the purchase: no student accounts, no ads, nothing to buy inside the app, and children's data stays on the iPad.</p>
+        </div>
+        <div class="schools-ctas">
+          <a href="/schools/" class="btn-primary">For Schools →</a>
+          <a href="mailto:info@amemobile.ca?subject=Schools" class="btn-ghost">info@amemobile.ca</a>
+        </div>
+      </div>
+      <div class="schools-apps">
+        <a class="school-app" href="/schools/#apps"><img src="images/icon-826575958.jpg" alt="" width="56" height="56" loading="lazy"/><div><h3>Visual Talker</h3><p class="use">Speech &amp; AAC</p><p>A voice for children who don't speak yet: tap pictures to say it out loud.</p></div></a>
+        <a class="school-app" href="/schools/#apps"><img src="images/icon-440280028.jpg" alt="" width="56" height="56" loading="lazy"/><div><h3>Visual Cue</h3><p class="use">Routines &amp; transitions</p><p>Picture schedules, First–Then boards and timers for the school day.</p></div></a>
+        <a class="school-app" href="/schools/#apps"><img src="images/icon-384838619.jpg" alt="" width="56" height="56" loading="lazy"/><div><h3>MagLetters</h3><p class="use">Early literacy</p><p>Letter magnets that speak, and Word Practice for first words.</p></div></a>
+        <a class="school-app" href="/schools/#apps"><img src="images/icon-429988765.jpg" alt="" width="56" height="56" loading="lazy"/><div><h3>Big or Small</h3><p class="use">Early thinking</p><p>Five calm minutes of spoken picture games: size, more or fewer, what's missing.</p></div></a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="about" style="background:var(--surface)">
   <div class="container">
     <div class="about-grid">
@@ -780,28 +829,14 @@ footer{
     <div class="contact-wrap">
       <div class="section-label fade-up">Contact</div>
       <h2 class="section-title fade-up">Let's Talk</h2>
-      <p class="section-sub fade-up" style="margin:0 auto 0">Have a project idea, partnership proposal, or just want to say hello? We'd love to hear from you.</p>
-      <div class="contact-form fade-up">
-        <div class="form-row">
-          <div class="form-group">
-            <label for="cName">Name</label>
-            <input type="text" id="cName" placeholder="Your name" autocomplete="name"/>
-          </div>
-          <div class="form-group">
-            <label for="cEmail">Email</label>
-            <input type="email" id="cEmail" placeholder="you@example.com" autocomplete="email"/>
-          </div>
+      <p class="section-sub fade-up" style="margin:0 auto 0">A project idea, a partnership, a question about an app, or a quote for your school: email us and a person will reply.</p>
+      <div class="contact-mail fade-up">
+        <a class="contact-address" href="mailto:info@amemobile.ca">info@amemobile.ca</a>
+        <div class="contact-choices">
+          <a class="btn-primary" href="mailto:info@amemobile.ca?subject=Schools">Email about schools</a>
+          <a class="btn-ghost" href="mailto:info@amemobile.ca?subject=App%20support">App support</a>
+          <a class="btn-ghost" href="mailto:info@amemobile.ca?subject=Partnership">Partnerships</a>
         </div>
-        <div class="form-group">
-          <label for="cSubject">Subject</label>
-          <input type="text" id="cSubject" placeholder="What's this about?"/>
-        </div>
-        <div class="form-group">
-          <label for="cMessage">Message</label>
-          <textarea id="cMessage" rows="5" placeholder="Tell us more…"></textarea>
-        </div>
-        <button class="form-submit" onclick="sendEmail()">Send Message →</button>
-        <div class="form-msg" id="formMsg"></div>
       </div>
     </div>
   </div>
@@ -813,24 +848,34 @@ footer{
     <img src="images/ame_logo.jpg" alt="AME Mobile" class="footer-logo-img"
       onerror="this.style.display='none'"/>
     <p class="footer-tagline">American Medical Ecosystem Mobile · Connected healthcare tools</p>
-    <nav class="footer-links" aria-label="Our apps">
-      <a href="/20-20-20/">20.20.20 eye breaks</a>
-      <a href="/20-20-20/rule/">The 20-20-20 rule</a>
-      <a href="/visual-cue/">Visual Cue schedules</a>
-      <a href="/sleepy-pi/">Sleepy Pi</a>
-      <a href="/nova-view/">Nova View magnifier</a>
-      <a href="/visual-kitchen/">Visual Kitchen</a>
-      <a href="/morning4u/">Morning4U</a>
-      <a href="/3000/">3000 vocabulary</a>
-      <a href="/big-or-small/">Big or Small</a>
-      <a href="/magletters/">MagLetters</a>
-      <a href="/actually/">Actually</a>
-      <a href="/seenquest/">SeenQuest</a>
-      <a href="/3strikes/">3 Strikes 2</a>
-      <a href="/coloring-city/">Coloring City</a>
-      <a href="/last-sol/">Last Sol</a>
-      <a href="/destroyer-defense/">Destroyer Defense</a>
-    </nav>
+    <div class="footer-apps" role="navigation" aria-label="Our apps">
+      <div><h3>For schools</h3>
+        <a href="/schools/">Schools overview</a>
+        <a href="https://visualtalker.com/" target="_blank" rel="noopener">Visual Talker AAC ↗</a>
+        <a href="/visual-cue/">Visual Cue schedules</a>
+        <a href="/magletters/">MagLetters</a>
+        <a href="/big-or-small/">Big or Small</a>
+      </div>
+      <div><h3>Eyes &amp; wellbeing</h3>
+        <a href="/20-20-20/">20.20.20 eye breaks</a>
+        <a href="/20-20-20/rule/">The 20-20-20 rule</a>
+        <a href="/sleepy-pi/">Sleepy Pi</a>
+        <a href="/nova-view/">Nova View magnifier</a>
+      </div>
+      <div><h3>Everyday</h3>
+        <a href="/morning4u/">Morning4U</a>
+        <a href="/visual-kitchen/">Visual Kitchen</a>
+        <a href="/3000/">3000 vocabulary</a>
+        <a href="/actually/">Actually</a>
+      </div>
+      <div><h3>Games</h3>
+        <a href="/seenquest/">SeenQuest</a>
+        <a href="/3strikes/">3 Strikes 2</a>
+        <a href="/coloring-city/">Coloring City</a>
+        <a href="/last-sol/">Last Sol</a>
+        <a href="/destroyer-defense/">Destroyer Defense</a>
+      </div>
+    </div>
     <div class="footer-links">
       <a href="https://apps.apple.com/us/developer/ame-mobile-inc/id384838622" target="_blank" rel="noopener">App Store</a>
       <a href="https://par4san.substack.com/" target="_blank" rel="noopener">Blog</a>
@@ -1086,21 +1131,6 @@ async function loadBlog(){
 /* ══════════════════════════════════════════════
    CONTACT FORM
 ══════════════════════════════════════════════ */
-function sendEmail(){
-  const name    = document.getElementById('cName').value.trim();
-  const email   = document.getElementById('cEmail').value.trim();
-  const subject = document.getElementById('cSubject').value.trim();
-  const message = document.getElementById('cMessage').value.trim();
-  const msgEl   = document.getElementById('formMsg');
-  function showMsg(txt, type){ msgEl.textContent=txt; msgEl.className='form-msg '+type; msgEl.style.display='block'; }
-  if (!name || !email || !message){ showMsg('Please fill in Name, Email, and Message.','error'); return; }
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){ showMsg('Please enter a valid email address.','error'); return; }
-  const body   = `Name: ${name}\nEmail: ${email}\n\n${message}`;
-  const mailto = `mailto:info@amemobile.ca?subject=${encodeURIComponent(subject||'Website Enquiry')}&body=${encodeURIComponent(body)}`;
-  window.location.href = mailto;
-  showMsg('✓ Opening your email client…','success');
-  setTimeout(()=>{ msgEl.style.display='none'; },4000);
-}
 
 /* ══════════════════════════════════════════════
    MOBILE NAV
