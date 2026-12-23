@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://amemobile.ca/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://amemobile.ca/20-20-20/</loc>
@@ -22,9 +22,12 @@
   </url>
   <url>
     <loc>https://amemobile.ca/big-or-small/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
-  <url><loc>https://amemobile.ca/reasonseed/</loc></url>
+  <url>
+    <loc>https://amemobile.ca/blog/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
   <url>
     <loc>https://amemobile.ca/coloring-city/</loc>
     <lastmod>2026-12-20</lastmod>
@@ -39,7 +42,7 @@
   </url>
   <url>
     <loc>https://amemobile.ca/magletters/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://amemobile.ca/morning4u/</loc>
@@ -51,7 +54,15 @@
   </url>
   <url>
     <loc>https://amemobile.ca/privacy/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://amemobile.ca/reasonseed/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://amemobile.ca/schools/</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://amemobile.ca/seenquest/</loc>
@@ -67,7 +78,7 @@
   </url>
   <url>
     <loc>https://amemobile.ca/visual-cue/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://amemobile.ca/visual-kitchen/</loc>
@@ -86,7 +97,15 @@
     <lastmod>2026-11-24</lastmod>
   </url>
   <url>
-    <loc>https://amemobile.ca/schools/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <loc>https://amemobile.ca/blog/buy-once-school-apps/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://amemobile.ca/blog/reasonseed-thinking-in-the-age-of-ai/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://amemobile.ca/schools/sheet/</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
 </urlset>

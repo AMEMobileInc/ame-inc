@@ -1,20 +1,16 @@
 [
   {
-    "title": "Beyond the Funding: The People Behind Rural Health Transformation",
-    "date": "2026-10-03",
-    "description": "Rural Care Journey follows the people, organizations, vendors, and implementation work behind the Rural Health Transformation Program across all 50 states.",
-    "link": "https://par4san.substack.com/p/beyond-the-funding-the-people-behind"
+    "title": "Why We Made ReasonSeed: Teaching Kids to Think With AI",
+    "date": "2026-12-23",
+    "link": "/blog/reasonseed-thinking-in-the-age-of-ai/",
+    "description": "Kids ask AI every day, and AI can sound sure and still be wrong. Why AME Mobile built ReasonSeed, and our approach to helping the next generation think first, judge AI answers and trust the evidence.",
+    "image": "/images/reasonseed/og-image.jpg"
   },
   {
-    "title": "RHTP’s Easy Part Is Over",
-    "date": "2026-08-15",
-    "description": "The Rural Health Transformation Program is moving from approved plans and funding announcements into procurement, delivery, and implementation across rural communities.",
-    "link": "https://par4san.substack.com/p/rhtps-easy-part-is-over"
-  },
-  {
-    "title": "RHTP’s Next Test: Who Can Deliver?",
-    "date": "2026-05-23",
-    "description": "As states move from strategy to execution, Rural Care Journey tracks opportunities, state activity, vendor readiness, and the capacity needed to deliver rural health transformation.",
-    "link": "https://par4san.substack.com/p/rhtps-next-test-who-can-deliver"
+    "title": "Buy Once, Everything Included: How We Make Apps for Schools",
+    "date": "2026-12-23",
+    "link": "/blog/buy-once-school-apps/",
+    "description": "Why AME Mobile's classroom apps, Visual Talker, Visual Cue, MagLetters, Big or Small and ReasonSeed, are one purchase with everything included: no subscriptions, no student accounts, no ads, data on the device.",
+    "image": "/images/blog/buy-once-school-apps.jpg"
   }
 ]
