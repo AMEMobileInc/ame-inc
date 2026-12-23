@@ -77,11 +77,11 @@ section{scroll-margin-top:72px;padding-block:56px;border-top:1px dashed var(--bo
 
   <section aria-labelledby="short">
     <div class="feature flip">
-      <div class="ytshort" id="ytshort" data-id="xKbEnOOqFgk"><button aria-label="Play ReasonSeed in 50 seconds"><img src="/images/reasonseed/reasonseed-short.jpg" alt=""/><span aria-hidden="true">▶</span></button></div>
+      <div class="ytshort"><iframe src="https://www.youtube-nocookie.com/embed/xKbEnOOqFgk?rel=0" title="ReasonSeed in 50 seconds" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
       <div>
         <h2 id="short">ReasonSeed in 50 seconds</h2>
         <p class="sub">Kids ask AI every day. Here's what they practise in ReasonSeed: judging the AI's answer, finding the evidence, and seeing their thinking grow on the Reasoning Compass.</p>
-        <p class="fine">Narration: AI voice. Filmed in the app on iPad. The video plays from YouTube when you press play. The full tour is at <a href="https://reasonseed.amemobile.ca/#video" target="_blank" rel="noopener">reasonseed.amemobile.ca</a>.</p>
+        <p class="fine">Narration: AI voice. Filmed in the app on iPad. The video is played by YouTube in privacy-enhanced mode. The full tour is at <a href="https://reasonseed.amemobile.ca/#video" target="_blank" rel="noopener">reasonseed.amemobile.ca</a>.</p>
       </div>
     </div>
   </section>
@@ -157,10 +157,6 @@ section{scroll-margin-top:72px;padding-block:56px;border-top:1px dashed var(--bo
     <details><summary>Is anything uploaded?</summary><p>No. Answers and reports stay on the device; there's no account, no analytics and no internet needed. See the <a href="/privacy/#reasonseed">privacy policy</a>.</p></details>
   </section>
 </main>
-<script>
-/* The short plays from YouTube (privacy-enhanced) only when pressed. */
-(function(){const box=document.getElementById('ytshort');box.querySelector('button').addEventListener('click',()=>{box.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+box.dataset.id+'?autoplay=1&rel=0" title="ReasonSeed in 50 seconds" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>'})})();
-</script>
 <div class="footer"><p><a href="/">AME Mobile</a><a href="/schools/">For schools</a><a href="/support/">Support</a><a href="/privacy/#reasonseed">Privacy Policy</a></p>© 2026 AME Mobile Inc. All rights reserved.</div>
 </body>
 </html>
