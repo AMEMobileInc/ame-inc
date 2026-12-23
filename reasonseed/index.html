@@ -42,6 +42,7 @@ section{scroll-margin-top:72px;padding-block:56px;border-top:1px dashed var(--bo
 .number strong{display:block;font-family:'Fraunces',serif;color:var(--accent);font-size:2.6rem;line-height:1;margin-bottom:10px}.number h3,.card h3{font-size:1.15rem;margin-bottom:6px}.number p,.card p{margin:0;color:var(--muted);font-size:.95rem}
 .cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.card .emoji{font-size:1.8rem;line-height:1;margin-bottom:10px;display:block}
 .feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:40px;align-items:center}.feature.flip{grid-template-columns:minmax(0,300px) minmax(0,1fr)}.feature.flip .shot{order:-1}
+.ytshort{position:relative;width:100%;max-width:300px;aspect-ratio:9/16;margin-inline:auto;border-radius:24px;overflow:hidden;background:#000;box-shadow:0 18px 50px rgba(27,27,58,.18)}.ytshort button,.ytshort iframe{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;cursor:pointer;background:#000}.ytshort img{width:100%;height:100%;object-fit:cover}.ytshort span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:72px;height:72px;border-radius:50%;background:var(--star);color:var(--text);font-size:28px;display:grid;place-items:center;box-shadow:0 6px 20px #0005}
 .shot{border-radius:24px;border:1px solid var(--border);box-shadow:0 18px 50px rgba(27,27,58,.18)}
 .gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.gallery figure{margin:0}.gallery img{border-radius:18px;border:1px solid var(--border)}.gallery figcaption{color:var(--muted);font-size:.85rem;padding:8px 2px 0}
 .wide{margin-top:24px;border-radius:20px;border:1px solid var(--border)}
@@ -73,6 +74,17 @@ section{scroll-margin-top:72px;padding-block:56px;border-top:1px dashed var(--bo
     </div>
     <img class="hero-shot" src="/images/reasonseed/iphone-01-think.jpg" width="506" height="1099" alt="A challenge: a bat and a ball cost $1.10 together. The student answered 5¢ and chose I think so, and the AI says the ball costs 10¢."/>
   </div>
+
+  <section aria-labelledby="short">
+    <div class="feature flip">
+      <div class="ytshort" id="ytshort" data-id="xKbEnOOqFgk"><button aria-label="Play ReasonSeed in 50 seconds"><img src="/images/reasonseed/reasonseed-short.jpg" alt=""/><span aria-hidden="true">▶</span></button></div>
+      <div>
+        <h2 id="short">ReasonSeed in 50 seconds</h2>
+        <p class="sub">Kids ask AI every day. Here's what they practise in ReasonSeed: judging the AI's answer, finding the evidence, and seeing their thinking grow on the Reasoning Compass.</p>
+        <p class="fine">Narration: AI voice. Filmed in the app on iPad. The video plays from YouTube when you press play. The full tour is at <a href="https://reasonseed.amemobile.ca/#video" target="_blank" rel="noopener">reasonseed.amemobile.ca</a>.</p>
+      </div>
+    </div>
+  </section>
 
   <section aria-labelledby="numbers">
     <h2 id="numbers">Trust the evidence, not the speaker</h2>
@@ -145,6 +157,10 @@ section{scroll-margin-top:72px;padding-block:56px;border-top:1px dashed var(--bo
     <details><summary>Is anything uploaded?</summary><p>No. Answers and reports stay on the device; there's no account, no analytics and no internet needed. See the <a href="/privacy/#reasonseed">privacy policy</a>.</p></details>
   </section>
 </main>
+<script>
+/* The short plays from YouTube (privacy-enhanced) only when pressed. */
+(function(){const box=document.getElementById('ytshort');box.querySelector('button').addEventListener('click',()=>{box.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+box.dataset.id+'?autoplay=1&rel=0" title="ReasonSeed in 50 seconds" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>'})})();
+</script>
 <div class="footer"><p><a href="/">AME Mobile</a><a href="/schools/">For schools</a><a href="/support/">Support</a><a href="/privacy/#reasonseed">Privacy Policy</a></p>© 2026 AME Mobile Inc. All rights reserved.</div>
 </body>
 </html>
