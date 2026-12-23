@@ -221,6 +221,7 @@ section{scroll-margin-top:72px;padding-block:56px;border-top:1px dashed var(--bo
           <tr><td><code>language</code></td><td>String</td><td>The language the app speaks: <code>en</code>, <code>fr</code>, <code>es</code>, <code>ko</code>, <code>ja</code> and more, or a voice such as <code>fr-CA</code> or <code>en-GB</code>. In MagLetters and Big or Small it sets the board and players' language.</td></tr>
           <tr><td><code>hideLinks</code></td><td>Boolean</td><td>No rating prompts, no purchase offers and no links out of the app (website, support, share, write a review).</td></tr>
           <tr><td><code>editLock</code></td><td>Boolean</td><td>Visual Talker: words and sentences can be spoken but not added, changed or deleted, and the switch can't be turned off on the iPad. The other apps' settings always ask a grown-up's question first.</td></tr>
+          <tr><td><code>starterSet</code></td><td>String</td><td><code>school</code> adds the school starter set once, the first time the app opens. Visual Cue: morning, lunch and recess, and afternoon routines on Home from Monday to Friday, First–Then boards, a Choice Time board, In the Classroom and Feelings boards. Visual Talker: 25 classroom sentences, such as "I need help" and "Can I go to the bathroom?", with pictures and spoken translations. Nothing on the iPad is removed. <em>Coming in the next update of both apps.</em></td></tr>
         </tbody>
       </table>
     </div>
@@ -228,6 +229,7 @@ section{scroll-margin-top:72px;padding-block:56px;border-top:1px dashed var(--bo
   &lt;key&gt;language&lt;/key&gt;&lt;string&gt;fr-CA&lt;/string&gt;
   &lt;key&gt;hideLinks&lt;/key&gt;&lt;true/&gt;
   &lt;key&gt;editLock&lt;/key&gt;&lt;true/&gt;
+  &lt;key&gt;starterSet&lt;/key&gt;&lt;string&gt;school&lt;/string&gt;
 &lt;/dict&gt;</code></pre>
     <p class="fine">Big or Small reads all three keys (version 8.0.2, on the App Store now), and Visual Talker reads <code>editLock</code> from version 8. The other apps and keys follow in coming updates. Questions from your IT team? Email <a href="mailto:info@amemobile.ca?subject=School%20IT">info@amemobile.ca</a>.</p>
   </section>
@@ -238,6 +240,7 @@ section{scroll-margin-top:72px;padding-block:56px;border-top:1px dashed var(--bo
       <details><summary>How do I keep a child in one app?</summary><p>Use Guided Access: in Settings → Accessibility → Guided Access, turn it on, open the app and triple-click the side or Home button. The iPad stays in that app until a grown-up enters the passcode.</p></details>
       <details><summary>How do I stop children changing the AAC board?</summary><p>In Visual Talker, open Settings → For Schools and Therapists and turn on Lock Editing. Settings then asks a grown-up's question before it opens, and words and sentences can't be added, changed or deleted.</p></details>
       <details><summary>How do I put the same words and schedules on every iPad?</summary><p>Set them up once, then in Visual Talker or Visual Cue open Settings → Share with other iPads → Share Library and AirDrop the file to each iPad (or save it to Files). On each iPad, choose Open a Library. Pictures and recordings come along, and nothing already there is removed. (Coming in the next update of both apps.)</p></details>
+      <details><summary>Is there a ready-made set for a classroom?</summary><p>Yes. In Visual Cue or Visual Talker, open Settings → For Schools → Add the school starter set. Visual Cue adds a school day of picture routines and classroom boards; Visual Talker adds 25 everyday classroom sentences with pictures. Change them as you like; nothing already on the iPad is removed. IT teams can add it to every iPad with the <code>starterSet</code> key above. (Coming in the next update of both apps.)</p></details>
       <details><summary>Can several children share one iPad?</summary><p>Yes. Visual Cue keeps a profile for each child, and Big or Small keeps each player's own progress.</p></details>
       <details><summary>Do the apps need the internet?</summary><p>No. Everything works offline. Visual Talker and Visual Cue can make new AI pictures for a word when the device is signed in and online; this is optional.</p></details>
       <details><summary>Can we try an app before buying for the whole school?</summary><p>Email <a href="mailto:info@amemobile.ca?subject=School%20pilot">info@amemobile.ca</a> with your school's name and the app you'd like to try, and we'll talk about a pilot.</p></details>
