@@ -214,13 +214,14 @@ nav{
 .schools-head .section-label{color:var(--accent3)}
 .schools-head .section-sub{margin:0;max-width:640px}
 .schools-ctas{display:flex;flex-direction:column;gap:10px;align-items:stretch;text-align:center}
-.schools-apps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.schools-apps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
 .school-app{display:flex;flex-direction:column;gap:12px;background:var(--card);border:1px solid var(--border);border-radius:16px;padding:18px;transition:transform .25s,border-color .25s}
 .school-app:hover{transform:translateY(-3px);border-color:rgba(52,211,153,.45)}
 .school-app img{width:56px;height:56px;border-radius:13px}
 .school-app h3{font-family:'Space Grotesk',sans-serif;font-size:1.05rem}
 .school-app .use{color:var(--accent3);font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin:2px 0 6px}
 .school-app p{color:var(--muted);font-size:.86rem}
+@media(max-width:1100px){.schools-apps{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:900px){.schools-apps{grid-template-columns:repeat(2,minmax(0,1fr))}.schools-head{grid-template-columns:1fr}.schools-ctas{flex-direction:row;flex-wrap:wrap}}
 @media(max-width:520px){.schools-box{padding:24px 18px}.schools-apps{grid-template-columns:1fr}.school-app{flex-direction:row;align-items:flex-start}}
 .footer-apps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 28px;width:100%;max-width:900px;text-align:left;padding:8px 0 18px;border-bottom:1px solid var(--border)}
@@ -735,7 +736,7 @@ footer{
         <div>
           <div class="section-label">For Schools</div>
           <h2 id="schools-title" class="section-title">Apps for the classroom,<br>bought once in Apple School Manager</h2>
-          <p class="section-sub">For special education, speech therapy and the early years. Everything is included in the purchase: no student accounts, no ads, nothing to buy inside the app, and children's data stays on the iPad.</p>
+          <p class="section-sub">For special education, speech therapy, the early years and critical thinking in the age of AI. Everything is included in the purchase: no student accounts, no ads, nothing to buy inside the app, and children's data stays on the iPad.</p>
         </div>
         <div class="schools-ctas">
           <a href="/schools/" class="btn-primary">For Schools →</a>
@@ -747,6 +748,7 @@ footer{
         <a class="school-app" href="/schools/#apps"><img src="images/icon-440280028.jpg" alt="" width="56" height="56" loading="lazy"/><div><h3>Visual Cue</h3><p class="use">Routines &amp; transitions</p><p>Picture schedules, First–Then boards and timers for the school day.</p></div></a>
         <a class="school-app" href="/schools/#apps"><img src="images/icon-384838619.jpg" alt="" width="56" height="56" loading="lazy"/><div><h3>MagLetters</h3><p class="use">Early literacy</p><p>Letter magnets that speak, and Word Practice for first words.</p></div></a>
         <a class="school-app" href="/schools/#apps"><img src="images/icon-429988765.jpg" alt="" width="56" height="56" loading="lazy"/><div><h3>Big or Small</h3><p class="use">Early thinking</p><p>Five calm minutes of spoken picture games: size, more or fewer, what's missing.</p></div></a>
+        <a class="school-app" href="/reasonseed/"><img src="images/icon-6851183713.jpg" alt="" width="56" height="56" loading="lazy"/><div><h3>ReasonSeed</h3><p class="use">Thinking &amp; AI skills</p><p>Ages 8–15 answer first, then judge an AI's answer and find the evidence.</p></div></a>
       </div>
     </div>
   </div>
