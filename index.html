@@ -1033,7 +1033,7 @@ function renderRecent(){
     card.querySelector('.note').textContent = s.whatsNew || app.desc.split(/(?<=\.) /)[0];
     grid.appendChild(card);
   });
-  document.getElementById('recentSynced').textContent = `From the App Store, ${fmtDate(STORE.synced)}.`;
+  document.getElementById('recentSynced').textContent = 'From the App Store, checked every hour.';
   document.getElementById('recent').hidden = false;
   document.getElementById('liveCount').textContent = STORE.apps.length;
   grid.querySelectorAll('.fade-up').forEach(el => fadeObserver.observe(el));
@@ -1058,7 +1058,7 @@ function renderApps(){
     const soon = isSoon(app);
     const url = s ? s.url : app.url;
     const fresh = s && Date.now() - Date.parse(s.updated) < FRESH_DAYS * 86400000;
-    const meta = s ? `<div class="app-meta">${fresh ? '<span class="app-fresh">Updated</span>' : ''}<span>v${s.version} · ${fmtDate(s.updated)}</span><span>· ${s.genre}</span></div>` : '';
+    const meta = s ? `<div class="app-meta">${fresh ? '<span class="app-fresh">Updated</span>' : ''}<span>v${s.version}</span><span>· ${s.genre}</span></div>` : '';
     const card = document.createElement('div');
     card.className = 'app-card fade-up';
     card.dataset.cat = app.cat;
