@@ -78,10 +78,15 @@ section{scroll-margin-top:72px;padding-block:56px;border-top:1px dashed var(--bo
 .keys tr:last-child td{border-bottom:none}.keys code,.plist code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.88em}
 .plist{background:#1f1b2e;color:#f4f1ff;border-radius:14px;padding:16px 20px;overflow-x:auto;margin:16px 0 8px}
 .ytwide{position:relative;width:100%;max-width:880px;aspect-ratio:16/9;margin:8px auto 0;border-radius:20px;overflow:hidden;background:#000;box-shadow:0 18px 50px rgba(16,33,58,.16)}.ytwide iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.vcard{margin:0;background:var(--card);border:1px solid var(--border);border-radius:22px;overflow:hidden}
+.vplayer{position:relative;display:block;aspect-ratio:16/9;background:#000}.vplayer img{width:100%;height:100%;object-fit:cover;opacity:.92;transition:opacity .2s}.vplayer:hover img,.vplayer:focus-visible img{opacity:1}.vplayer iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vplay{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:rgba(0,0,0,.62);display:grid;place-items:center}.vplay::after{content:"";margin-left:6px;border-style:solid;border-width:12px 0 12px 20px;border-color:transparent transparent transparent #fff}
+.vcard figcaption{display:flex;gap:12px;align-items:center;padding:14px 18px}.vcard figcaption img{width:40px;height:40px;border-radius:10px}.vcard strong{display:block;font-family:'Fraunces',serif;font-size:1.05rem}.vcard span{color:var(--muted);font-size:.92rem}
+@media(max-width:760px){.vgrid{grid-template-columns:1fr}}@media(prefers-reduced-motion:reduce){.vplayer img{transition:none}}
 </style>
 </head>
 <body>
-<nav><div class="nav-inner"><a class="brand" href="/">AME Mobile Inc.</a><div class="snav"><a href="#apps">Apps</a><a href="#uses">In the classroom</a><a href="#buy">How to buy</a><a href="#privacy">Privacy</a><a href="#it">For IT</a><a class="mail" href="mailto:info@amemobile.ca?subject=Schools">Email us</a></div></div></nav>
+<nav><div class="nav-inner"><a class="brand" href="/">AME Mobile Inc.</a><div class="snav"><a href="#apps">Apps</a><a href="#uses">In the classroom</a><a href="#video">Videos</a><a href="#buy">How to buy</a><a href="#privacy">Privacy</a><a href="#it">For IT</a><a class="mail" href="mailto:info@amemobile.ca?subject=Schools">Email us</a></div></div></nav>
 
 <main class="wrap">
   <div class="hero" style="grid-template-columns:1fr">
@@ -182,10 +187,13 @@ section{scroll-margin-top:72px;padding-block:56px;border-top:1px dashed var(--bo
   </section>
 
   <section id="video" aria-labelledby="video-h">
-    <h2 id="video-h">See Visual Cue in a school day</h2>
-    <p class="sub">A one-minute tour on iPad: the day's picture schedule, checking off each step, First–Then, a visual timer, token boards and the progress report.</p>
-    <div class="ytwide"><iframe src="https://www.youtube-nocookie.com/embed/Vc8Hj0lkcLs?rel=0" title="Visual Cue for Schools: a one-minute tour" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
-    <p class="fine">Narration: AI voice. Filmed in Visual Cue 11 on iPad with sample school routines. The video is played by YouTube in privacy-enhanced mode. A 30-second version is on <a href="https://www.youtube.com/shorts/FPQHN_sAvDU" target="_blank" rel="noopener">YouTube Shorts</a>.</p>
+    <h2 id="video-h">See the apps in a school day</h2>
+    <p class="sub">Short narrated videos of each app in real classroom use, filmed on iPad with sample school data. New ones appear here as they are published.</p>
+    <div class="vgrid" data-school-videos>
+      <figure class="vcard"><a class="vplayer" href="https://www.youtube.com/watch?v=Vc8Hj0lkcLs" data-id="Vc8Hj0lkcLs" aria-label="Play video: Visual Cue for Schools: visual schedules for every classroom (tour)"><img src="https://i.ytimg.com/vi/Vc8Hj0lkcLs/hqdefault.jpg" alt="" loading="lazy"/><span class="vplay"></span></a><figcaption><img src="/images/icon-440280028.jpg" alt="" width="40" height="40"/><div><strong>Visual Cue</strong><span>Visual Cue for Schools: visual schedules for every classroom (tour)</span></div></figcaption></figure>
+      <figure class="vcard"><a class="vplayer" href="https://www.youtube.com/watch?v=vYODYS40jL8" data-id="vYODYS40jL8" aria-label="Play video: ReasonSeed: teach kids to check AI answers (ages 8–15)"><img src="https://i.ytimg.com/vi/vYODYS40jL8/hqdefault.jpg" alt="" loading="lazy"/><span class="vplay"></span></a><figcaption><img src="/images/reasonseed/icon.jpg" alt="" width="40" height="40"/><div><strong>ReasonSeed</strong><span>ReasonSeed is on the App Store: teach kids to check AI answers (ages 8–15)</span></div></figcaption></figure>
+    </div>
+    <p class="fine">Narration: AI voice. Videos play from YouTube in privacy-enhanced mode, and nothing loads from YouTube until you press play (only the picture). More on our <a href="https://www.youtube.com/@amemobileapps" target="_blank" rel="noopener">YouTube channel</a>.</p>
   </section>
 
   <section id="buy" aria-labelledby="buy-h">
@@ -254,5 +262,6 @@ section{scroll-margin-top:72px;padding-block:56px;border-top:1px dashed var(--bo
 </main>
 
 <div class="footer"><a href="/">AME Mobile</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="mailto:info@amemobile.ca?subject=Schools">info@amemobile.ca</a><br/>© 2026 AME Mobile Inc. All rights reserved.</div>
+<script src="/schools/videos.js" defer></script>
 </body>
 </html>
