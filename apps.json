@@ -1,19 +1,145 @@
 {
- "synced": "2026-12-18T12:02:59Z",
+ "synced": "2026-12-31T18:07:28Z",
  "apps": [
   {
-   "store": "872763741",
-   "name": "20.20.20: Eye Care & Tracker",
-   "version": "5.8.0",
-   "updated": "2026-12-18T00:27:46Z",
-   "released": "2015-11-13T21:02:28Z",
-   "genre": "Health & Fitness",
-   "whatsNew": "20.20.20 is now on iPad, with the same Plus: your day beside your progress, and a big countdown you can read from across the desk",
+   "store": "1114654369",
+   "name": "SeenQuest: Memory Games",
+   "version": "2.1.1",
+   "updated": "2026-12-30T20:57:18Z",
+   "released": "2016-05-26T20:49:41Z",
+   "genre": "Games",
+   "whatsNew": "Quiet in silent mode: the tones now follow your Ring/Silent switch. Turn on Play Sounds in Silent Mode in Settings to hear them anyway",
    "price": "Free",
    "rating": 0,
    "ratings": 0,
+   "url": "https://apps.apple.com/us/app/seenquest-memory-games/id1114654369",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/65/30/26/653026f8-dcf7-ca38-1e32-e779422e2095/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+  },
+  {
+   "store": "6832237721",
+   "name": "325 BC",
+   "version": "1.1.1",
+   "updated": "2026-12-30T19:28:11Z",
+   "released": "2026-11-09T08:00:00Z",
+   "genre": "Education",
+   "whatsNew": "Quiet in silent mode: sounds now follow your Ring/Silent switch. Turn on Play Sounds in Silent Mode in Settings to hear them anyway",
+   "price": "Free",
+   "rating": 0,
+   "ratings": 0,
+   "url": "https://apps.apple.com/us/app/325-bc/id6832237721",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2c/b1/c0/2cb1c077-7fe8-5cd0-0b62-6765b70c3f82/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+  },
+  {
+   "store": "826575958",
+   "name": "Visual Talker",
+   "version": "8.1.0",
+   "updated": "2026-12-29T10:37:25Z",
+   "released": "2014-03-21T21:47:41Z",
+   "genre": "Education",
+   "whatsNew": "School starter set: Settings → For Schools adds 25 everyday classroom sentences, such as \"I need help\", \"Can I go to the bathroom?\" and \"It's my turn\", with…",
+   "price": "$29.99",
+   "rating": 0,
+   "ratings": 0,
+   "url": "https://apps.apple.com/us/app/visual-talker/id826575958",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/30/79/55/30795537-8d04-c1ac-b853-e0a9c5bd31de/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+  },
+  {
+   "store": "440280028",
+   "name": "Visual Cue",
+   "version": "11.1.0",
+   "updated": "2026-12-26T12:38:43Z",
+   "released": "2011-06-11T00:41:40Z",
+   "genre": "Education",
+   "whatsNew": "School starter set: Settings → For Schools adds school-day routines, First–Then, Choice time, In the classroom and Feelings boards, and computer-time tokens",
+   "price": "$19.99",
+   "rating": 2,
+   "ratings": 1,
+   "url": "https://apps.apple.com/us/app/visual-cue/id440280028",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/25/45/1d/25451d6b-c55c-9491-2a08-6bf98090a567/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+  },
+  {
+   "store": "6851183713",
+   "name": "ReasonSeed: Think & Learn",
+   "version": "1.0.0",
+   "updated": "2026-12-24T23:50:31Z",
+   "released": "2026-12-24T08:00:00Z",
+   "genre": "Education",
+   "whatsNew": "",
+   "price": "$19.99",
+   "rating": 0,
+   "ratings": 0,
+   "url": "https://apps.apple.com/us/app/reasonseed-think-learn/id6851183713",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/19/13/67/19136707-c2ec-7c7a-7e3b-80c80a2ca6b4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+  },
+  {
+   "store": "429988765",
+   "name": "Big or Small: Brain Training",
+   "version": "8.0.2",
+   "updated": "2026-12-23T06:56:52Z",
+   "released": "2011-04-11T23:35:15Z",
+   "genre": "Education",
+   "whatsNew": "Everything is included now: every game any time, a player for each child, 30 and 90 day charts, check-ups and the detailed PDF report, with nothing to buy…",
+   "price": "$4.99",
+   "rating": 2.3,
+   "ratings": 3,
+   "url": "https://apps.apple.com/us/app/big-or-small-brain-training/id429988765",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/aa/53/f3/aa53f38f-755b-6b5a-8196-05e9f9c0d126/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+  },
+  {
+   "store": "384838619",
+   "name": "MagLetters",
+   "version": "5.0.1",
+   "updated": "2026-12-22T21:35:49Z",
+   "released": "2010-08-04T21:30:40Z",
+   "genre": "Education",
+   "whatsNew": "New: Word Practice. A word appears as grey letter outlines with its picture. Your child drags the right letters in, then every letter sounds out, the word…",
+   "price": "$4.99",
+   "rating": 0,
+   "ratings": 0,
+   "url": "https://apps.apple.com/us/app/magletters/id384838619",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ed/97/fa/ed97fa89-89e0-a688-7517-dc8c12410d06/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+  },
+  {
+   "store": "872763741",
+   "name": "20.20.20: Eye Care & Tracker",
+   "version": "5.9.0",
+   "updated": "2026-12-21T18:02:00Z",
+   "released": "2015-11-13T21:02:28Z",
+   "genre": "Health & Fitness",
+   "whatsNew": "20 Days for Your Eyes, January 12 to 31: take an eye break on any 12 of the 20 days and earn the Far Point badge",
+   "price": "Free",
+   "rating": 5,
+   "ratings": 1,
    "url": "https://apps.apple.com/us/app/20-20-20-eye-care-tracker/id872763741",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/19/41/a5/1941a5e9-243f-380f-e8a9-49a58b0ebc8f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ac/35/b9/ac35b992-4313-6240-f4cf-f5b6604ec358/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+  },
+  {
+   "store": "6838076924",
+   "name": "Destroyer Defense",
+   "version": "1.0.0",
+   "updated": "2026-12-19T22:11:44Z",
+   "released": "2026-12-19T08:00:00Z",
+   "genre": "Games",
+   "whatsNew": "",
+   "price": "Free",
+   "rating": 0,
+   "ratings": 0,
+   "url": "https://apps.apple.com/us/app/destroyer-defense/id6838076924",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5c/21/af/5c21afbc-7f6f-f577-9f67-5f582c49581a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+  },
+  {
+   "store": "6838781510",
+   "name": "Last Sol: Mars Expedition",
+   "version": "1.2.0",
+   "updated": "2026-12-19T00:15:24Z",
+   "released": "2026-12-02T08:00:00Z",
+   "genre": "Games",
+   "whatsNew": "Make a holiday card on Mars: choose a real Mars photo or your own base, add a tree made of rocket parts, and write a few words.",
+   "price": "Free",
+   "rating": 0,
+   "ratings": 0,
+   "url": "https://apps.apple.com/us/app/last-sol-mars-expedition/id6838781510",
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d6/d1/d5/d6d1d561-a8a5-5fcc-6e96-104c29ba2382/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
   },
   {
    "store": "988963521",
@@ -28,20 +154,6 @@
    "ratings": 0,
    "url": "https://apps.apple.com/us/app/3-strikes-2-battletable/id988963521",
    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a4/3c/78/a43c787b-a98c-89a7-6d83-a4995d6019ff/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
-  },
-  {
-   "store": "384838619",
-   "name": "MagLetters",
-   "version": "4.3.2",
-   "updated": "2026-12-16T17:42:51Z",
-   "released": "2010-08-04T21:30:40Z",
-   "genre": "Education",
-   "whatsNew": "Holiday Letters: open the Holiday board straight from the App Store event",
-   "price": "$1.99",
-   "rating": 0,
-   "ratings": 0,
-   "url": "https://apps.apple.com/us/app/magletters/id384838619",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dc/fc/ba/dcfcba6f-aa1a-eec6-7e13-1fe40e1bcc31/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
   },
   {
    "store": "1236877005",
@@ -97,7 +209,7 @@
    "rating": 0,
    "ratings": 0,
    "url": "https://apps.apple.com/us/app/morning4u-little-discoveries/id998911211",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bd/21/ee/bd21eeb6-56c3-87ba-5737-88ebfc725340/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/4d/b6/d94db67e-9924-1e14-1ff6-4fbad7c84eae/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
   },
   {
    "store": "1332498755",
@@ -114,20 +226,6 @@
    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f6/84/47/f684470f-ce40-7ce7-06da-5e7f6c6aba60/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
   },
   {
-   "store": "6838781510",
-   "name": "Last Sol: Mars Expedition",
-   "version": "1.1.0",
-   "updated": "2026-12-07T15:41:59Z",
-   "released": "2026-12-02T08:00:00Z",
-   "genre": "Games",
-   "whatsNew": "Last Sol Plus is now $9.99 a year or $0.99 a month, or yours for good with Lifetime. Bought Plus before? You keep it: nothing changes for you.",
-   "price": "Free",
-   "rating": 0,
-   "ratings": 0,
-   "url": "https://apps.apple.com/us/app/last-sol-mars-expedition/id6838781510",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/c8/74/22c87412-531c-579e-b20f-34ebe2399f92/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
-  },
-  {
    "store": "6670708178",
    "name": "Coloring City: Paint & Jump",
    "version": "2.0.1",
@@ -142,48 +240,6 @@
    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8e/20/8d/8e208d96-cd2b-e71b-700c-c7718e094437/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
   },
   {
-   "store": "440280028",
-   "name": "Visual Cue",
-   "version": "10.1.0",
-   "updated": "2026-12-07T14:41:57Z",
-   "released": "2011-06-11T00:41:40Z",
-   "genre": "Education",
-   "whatsNew": "Visual Cue now speaks your language: the whole app in Japanese, Korean, German, French, Spanish, Italian, Brazilian Portuguese, and Chinese (Simplified and…",
-   "price": "$9.99",
-   "rating": 2,
-   "ratings": 1,
-   "url": "https://apps.apple.com/us/app/visual-cue/id440280028",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/00/5f/90005f2e-93fb-9019-8f0a-d87944c70cb4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
-  },
-  {
-   "store": "429988765",
-   "name": "Big or Small: Brain Training",
-   "version": "7.2.1",
-   "updated": "2026-11-30T05:39:48Z",
-   "released": "2011-04-11T23:35:15Z",
-   "genre": "Education",
-   "whatsNew": "Questions are read aloud clearly again: words are no longer cut short, especially just after opening the app or coming back to it",
-   "price": "$4.99",
-   "rating": 2.3,
-   "ratings": 3,
-   "url": "https://apps.apple.com/us/app/big-or-small-brain-training/id429988765",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8c/6a/26/8c6a26bc-e7f0-03a9-860c-78dcf082884b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
-  },
-  {
-   "store": "6832237721",
-   "name": "325 BC",
-   "version": "1.1.0",
-   "updated": "2026-11-26T21:56:24Z",
-   "released": "2026-11-09T08:00:00Z",
-   "genre": "Education",
-   "whatsNew": "160 new puzzles: ten more for every epoch, from al-Khwarizmi's x² + 10x = 39 to Kepler's third law and Grover's search",
-   "price": "Free",
-   "rating": 0,
-   "ratings": 0,
-   "url": "https://apps.apple.com/us/app/325-bc/id6832237721",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/eb/ab/eb/ebabeb9a-1a36-8dae-7b53-89568513338b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
-  },
-  {
    "store": "6746279573",
    "name": "HapticMind – Meditate by Touch",
    "version": "2.4.0",
@@ -195,21 +251,7 @@
    "rating": 0,
    "ratings": 0,
    "url": "https://apps.apple.com/us/app/hapticmind-meditate-by-touch/id6746279573",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/72/89/167289e1-9696-c690-43c6-232041fb1f12/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
-  },
-  {
-   "store": "1114654369",
-   "name": "SeenQuest: Memory Games",
-   "version": "2.1.0",
-   "updated": "2026-11-25T22:09:03Z",
-   "released": "2016-05-26T20:49:41Z",
-   "genre": "Games",
-   "whatsNew": "Meet Pocket the magpie, and a lot more fun:",
-   "price": "Free",
-   "rating": 0,
-   "ratings": 0,
-   "url": "https://apps.apple.com/us/app/seenquest-memory-games/id1114654369",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/db/c6/7edbc67d-b5c0-25fc-3474-f0d0a82fe9c0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1a/7e/aa/1a7eaac7-1065-aef6-c5f2-f56c1a6f0227/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
   },
   {
    "store": "1216677484",
@@ -238,20 +280,6 @@
    "ratings": 0,
    "url": "https://apps.apple.com/us/app/visual-express/id882220839",
    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/98/42/a5/9842a53c-a83e-2474-f8ed-c8099bfec2dd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
-  },
-  {
-   "store": "826575958",
-   "name": "Visual Talker",
-   "version": "7.0.1",
-   "updated": "2026-11-09T13:11:20Z",
-   "released": "2014-03-21T21:47:41Z",
-   "genre": "Education",
-   "whatsNew": "Moving from Visual Express? Bring your words with you.",
-   "price": "$9.99",
-   "rating": 0,
-   "ratings": 0,
-   "url": "https://apps.apple.com/us/app/visual-talker/id826575958",
-   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/38/5c/ed/385cedab-0796-504a-4759-4070067394d1/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
   },
   {
    "store": "6745224568",
