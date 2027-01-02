@@ -36,11 +36,32 @@
    "published": "2026-12-29T19:01:32+00:00"
   },
   {
+   "id": "ngxVQ2PchLE",
+   "app": "destroyer-defense",
+   "title": "Defend your ship: retro naval arcade ⚓️",
+   "short": true,
+   "published": "2026-12-29T18:46:14+00:00"
+  },
+  {
    "id": "vYODYS40jL8",
    "app": "6851183713",
    "title": "ReasonSeed is on the App Store: teach kids to check AI answers (ages 8–15)",
    "short": false,
    "published": "2026-12-27T19:00:30+00:00"
+  },
+  {
+   "id": "Do-J3eH-s4s",
+   "app": "6851183713",
+   "title": "Your kids ask AI. Do they check the answer? ReasonSeed is out now",
+   "short": true,
+   "published": "2026-12-27T18:45:42+00:00"
+  },
+  {
+   "id": "x0gA_02Wgyk",
+   "app": "872763741",
+   "title": "Tired eyes after a day of screens? Try this 20-second break 👀",
+   "short": true,
+   "published": "2026-12-26T18:45:26+00:00"
   },
   {
    "id": "FPQHN_sAvDU",
@@ -64,11 +85,39 @@
    "published": "2026-12-23T19:00:38+00:00"
   },
   {
+   "id": "JUGuUx6KNPg",
+   "app": "429988765",
+   "title": "Is my child getting it? A calm way to see 🌱",
+   "short": true,
+   "published": "2026-12-23T18:45:53+00:00"
+  },
+  {
    "id": "iGFgnl9vk_A",
    "app": "6851183713",
    "title": "ReasonSeed: teach kids to check AI answers (ages 8–15, iPad and iPhone)",
    "short": false,
    "published": "2026-12-23T14:17:50+00:00"
+  },
+  {
+   "id": "ronm4YBdZmQ",
+   "app": "988963521",
+   "title": "A holiday game for two, on one iPad ❄️ 3 Strikes 2",
+   "short": true,
+   "published": "2026-12-22T18:45:23+00:00"
+  },
+  {
+   "id": "cdhPxK8oI-A",
+   "app": "last-sol",
+   "title": "Send a holiday card from Mars 🎄 Last Sol: Mars Expedition",
+   "short": true,
+   "published": "2026-12-19T18:45:22+00:00"
+  },
+  {
+   "id": "Hukh4OeXBpE",
+   "app": "384838619",
+   "title": "Holiday Letters: spell winter words with your little one ❄️ MagLetters",
+   "short": true,
+   "published": "2026-12-17T00:30:40+00:00"
   },
   {
    "id": "xikKN8tt9AQ",
@@ -78,6 +127,27 @@
    "published": "2026-12-16T19:00:52+00:00"
   },
   {
+   "id": "g10NDHFFqjw",
+   "app": "1306950440",
+   "title": "A magnifier that translates and reads aloud 🔍",
+   "short": true,
+   "published": "2026-12-16T18:45:40+00:00"
+  },
+  {
+   "id": "-dBNmFopd3k",
+   "app": "872763741",
+   "title": "Your AirPods can remind you to sit tall 🎧",
+   "short": true,
+   "published": "2026-12-15T18:45:40+00:00"
+  },
+  {
+   "id": "vkkcAwezpFI",
+   "app": "872763741",
+   "title": "How to set up Posture with AirPods in 20.20.20 (iPhone guide)",
+   "short": false,
+   "published": "2026-12-15T00:30:02+00:00"
+  },
+  {
    "id": "ANIGaKrYWko",
    "app": "1332498755",
    "title": "Visual Kitchen: read a grocery flyer and plan cheaper dinners (Smart Savings)",
@@ -85,11 +155,25 @@
    "published": "2026-12-14T19:00:25+00:00"
   },
   {
+   "id": "iVKrXOU-SXM",
+   "app": "1332498755",
+   "title": "Read a grocery flyer, plan cheaper dinners 🛒",
+   "short": true,
+   "published": "2026-12-14T18:45:01+00:00"
+  },
+  {
    "id": "RcozO4Lq6tE",
    "app": "998911211",
    "title": "Morning4U: a gentle morning companion with one little surprise a day (tour)",
    "short": false,
    "published": "2026-12-14T17:17:20+00:00"
+  },
+  {
+   "id": "35j5-1QqnFs",
+   "app": "998911211",
+   "title": "Every morning, a little unexpected 🐦",
+   "short": true,
+   "published": "2026-12-14T17:16:56+00:00"
   },
   {
    "id": "JNX_rw3mB-A",
@@ -104,6 +188,13 @@
    "title": "Visual Talker 7: simple AAC that learns how you talk (tour)",
    "short": false,
    "published": "2026-12-13T19:01:09+00:00"
+  },
+  {
+   "id": "WAdRYFqupSQ",
+   "app": "826575958",
+   "title": "AAC that learns how you talk 🗣️",
+   "short": true,
+   "published": "2026-12-13T18:45:43+00:00"
   },
   {
    "id": "J0EQNE9kJsk",
@@ -141,6 +232,13 @@
    "published": "2026-12-11T19:01:21+00:00"
   },
   {
+   "id": "RwD9MojUDQI",
+   "app": "1216677484",
+   "title": "Photos + your voice = a video story 🎙️",
+   "short": true,
+   "published": "2026-12-11T18:45:58+00:00"
+  },
+  {
    "id": "-JrhCtv-wOo",
    "app": "384838619",
    "title": "MagLetters 4.3: holiday letters and stickers for little hands ❄️",
@@ -155,11 +253,25 @@
    "published": "2026-12-10T00:32:30+00:00"
   },
   {
+   "id": "q7L7LcRtGT8",
+   "app": "872763741",
+   "title": "Eye Massage: a spoken minute for tired eyes 👀 20.20.20",
+   "short": true,
+   "published": "2026-12-08T00:30:31+00:00"
+  },
+  {
    "id": "GB0MYXcrLR8",
    "app": "last-sol",
    "title": "Last Sol: Mars Expedition is now on the Mac: land, build, explore, go home (tour)",
    "short": false,
    "published": "2026-12-07T00:30:37+00:00"
+  },
+  {
+   "id": "CAou4EFGu24",
+   "app": "last-sol",
+   "title": "Land on Mars, now on your Mac 🚀 Last Sol: Mars Expedition",
+   "short": true,
+   "published": "2026-12-07T00:30:11+00:00"
   },
   {
    "id": "UMAI3Q5DoAA",
@@ -183,6 +295,13 @@
    "published": "2026-12-06T00:45:23+00:00"
   },
   {
+   "id": "fSbMH6gGEGc",
+   "app": "1236877005",
+   "title": "Can't sleep? Let Sleepy Pi read you the digits of π 🌙",
+   "short": true,
+   "published": "2026-12-06T00:30:09+00:00"
+  },
+  {
    "id": "60hdYHYJZUc",
    "app": "1114654369",
    "title": "SeenQuest: Memory Games, I Saw It rebuilt, for every age (tour)",
@@ -202,6 +321,13 @@
    "title": "Coloring City: paint every lock, then run! Now on Mac 🎨 #Shorts",
    "short": true,
    "published": "2026-12-04T18:45:38+00:00"
+  },
+  {
+   "id": "u38qp7zJy0c",
+   "app": "last-sol",
+   "title": "Can you land on Mars? Last Sol: Mars Expedition 🚀",
+   "short": true,
+   "published": "2026-12-04T17:15:08+00:00"
   },
   {
    "id": "_Q5w3SA_HBA",
