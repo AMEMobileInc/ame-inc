@@ -1039,7 +1039,8 @@ function renderRecent(){
 /* "Watch the video": the app page's video section when it has one, otherwise the newest video on YouTube. */
 function watchLink(app){
   const key = storeId(app) || app.id;
-  const videos = VIDEOS[key] || VIDEOS[app.id];
+  const page = (app.web || '').match(/\/([a-z0-9-]+)\/$/)?.[1];   // videos filed under the page's key (last-sol)
+  const videos = VIDEOS[key] || VIDEOS[app.id] || (page && VIDEOS[page]);
   if (!videos || !videos.length) return '';
   const onSite = app.web && /^(https:\/\/amemobile\.ca)?\/[a-z0-9-]+\/$/.test(app.web);
   const v = videos.find(x => !x.short) || videos[0];

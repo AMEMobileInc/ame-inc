@@ -88,13 +88,17 @@
       h2.textContent = 'Watch it in action';
       const sub = document.createElement('p');
       sub.className = 'sub';
-      sub.textContent = 'A narrated tour of the app, and short clips. Videos play from YouTube when you press play.';
+      sub.textContent = 'A narrated tour of the app and a short clip. Videos play from YouTube when you press play.';
       const grid = document.createElement('div');
       grid.className = 'vids';
-      // One full tour and up to three Shorts keep the section tidy; the rest are on the channel.
-      const longs = videos.filter((v) => !v.short).slice(0, 1);
-      const shorts = videos.filter((v) => v.short).slice(0, longs.length ? 2 : 3);
-      [...longs, ...shorts].forEach((v) => grid.append(card(v)));
+      // The main video and one Short; guides, school cuts and the rest are on the channel. The main video is the
+      // newest one called a tour, else the first long one (the launch video, which shows the features). The Short is
+      // the newest that isn't seasonal.
+      const longs = videos.filter((v) => !v.short);
+      const main = longs.find((v) => /\btour\b/i.test(v.title)) || longs[longs.length - 1];
+      const shorts = videos.filter((v) => v.short);
+      const short = shorts.find((v) => !/holiday|christmas|❄️|🎄/i.test(v.title)) || shorts[0];
+      [main, short].filter(Boolean).forEach((v) => grid.append(card(v)));
       section.setAttribute('aria-labelledby', 'watch-title');
       body.replaceChildren(h2, sub, grid);
       section.hidden = false;
